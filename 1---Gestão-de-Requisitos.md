@@ -59,6 +59,8 @@ Apresentamos nas figuras abaixo diagramas de classes e de uso para especificaç�
 
 
 ## Casos de Uso
+
+### Casos de Uso Cadastrais
 |      Caso de Uso      | Ações,Possíveis |                                                                        Observações                                                                       | Requisitos |        Classes       |
 |:---------------------:|:---------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------:|:--------------------:|
 | Cadastrar,Militar     |     I, A, E     |                                                                                                                                                          |            | Militar, Unidade     |
@@ -67,6 +69,20 @@ Apresentamos nas figuras abaixo diagramas de classes e de uso para especificaç�
 | Cadastrar,Unidade     |     I, A, E     | [E] Não pode se excluir uma,unidade se está estiver alocada a um SCO                                                                                     |            | Unidade              |
 | Cadastrar,Equipe      |     I, A, E     | [I] O cadastro de Equipes é,feito a já mediante alocação de da mesma a um SCO, [E] Não pode se excluir uma,equipe se está possuir recursos alocado a ela |            | Equipe, Unidade, SCO |
 | Cadastrar,SCO         |     I, A, E     | [I] O cadastro do SCO é,feito a já mediante alocação de recursos ao mesmo, [E] Não pode se excluir uma,unidade se está possuir recursos alocado a ela    |            | SCO, Unidade, Equipe |
+
+
+### Fluxos de Eventos Normais
+
+| Nome do Fluxo,de Eventos Normal | Precondição                      | Descrição                                                                                                                                                                               |
+|---------------------------------|----------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Login                           |                                  | 1. É digitado o login, 2. É digitado a senha, 3. Sistema verifica se o login e a senha são validos,  4. É dado o acesso ao sistema                                                      |
+| Realocar Militar                | Já existir uma Unidade e um,SCO. | 1. Na tela de criação do SCO, 2. Selecionar militares que deseje realocar ao SCO, 3. Sistema verifica se esse militar já está alocado a outro,SCO, 4.Sistema,confirma realocação        |
+| Realocar Equipamento            | Já existir uma Unidade e um,SCO. | 1. Na tela de criação do SCO, 2. Selecionar equipamentos que deseje realocar ao SCO, 3. Sistema verifica se esse equipamento já está alocado a,outro SCO, 4.Sistema,confirma realocação |
+| Realocar Viatura                | Já existir uma Unidade e um,SCO. | 1. Na tela de criação do SCO, 2. Selecionar viaturas que deseje realocar ao SCO, 3. Sistema verifica se essa viatura já está alocada a outro,SCO, 4.Sistema,confirma realocação         |
+| Desalocar Militar               |                                  | 1. Selecionar militares que deseje desalocar do SCO, 2.Sistema,confirma realocação                                                                                                      |
+| Desalocar Equipamento           |                                  | 1. Selecionar equipamento que deseje desalocar do SCO, 2.Sistema confirma realocação                                                                                                    |
+| Desalocar Viatura               |                                  | 1. Selecionar viaturas que deseje desalocar do SCO, 2.Sistema confirma realocação                                                                                                       |
+
 
 
 #### Diretoria
