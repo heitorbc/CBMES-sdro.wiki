@@ -83,6 +83,15 @@ Apresentamos nas figuras abaixo diagramas de classes e de uso para especificaç�
 | Desalocar Viatura               |                                  | 1. Selecionar viaturas que deseje desalocar do SCO, 2.Sistema confirma realocação                                                                                                       |
 
 
+### Fluxos de Eventos Variantes
+| Nome do,Fluxo de Eventos Normal Relacionado | Variante                                                             | Descrição                                                        |
+|---------------------------------------------|----------------------------------------------------------------------|------------------------------------------------------------------|
+| Login                                       | 3. Sistema verifica o login e a senha, mas não valida                | 3.a. – Sistema informa o,problema, 3.b. – Login Cancelado        |
+| Realocar Militar                            | 3. Sistema verifica que,esse militar já está alocado a outro SCO     | 3.a. – Sistema informa o,problema, 3.b. – Realocação é cancelada |
+| Realocar Equipamento                        | 3. Sistema verifica que,esse equipamento já está alocado a outro SCO | 3.a. – Sistema informa o,problema, 3.b. – Realocação é cancelada |
+| Realocar Viatura                            | 3. Sistema verifica que,essa viatura já está alocada a outro SCO     | 3.a. – Sistema informa o,problema, 3.b. – Realocação é cancelada |
+
+
 #### Diretoria
 ![](https://s17.postimg.org/5qtxu4unz/Diretoria.png)
 
