@@ -21,7 +21,10 @@ O sistema deverá ser web para facilitar o acesso e possuir uma fácil utilizaç
 
 
 ### Requisitos Funcionais
-
+| Identificador |                 Descrição                 | Depende |
+|:-------------:|:-----------------------------------------:|:-------:|
+| RF1           | O sistema deve,permitir o cadastro de SCO |         |
+| RF2           | O sistema deve,permitir o cadastro de SCO | RF1     |
 
 ### Requisitos Não Funcionais
 
