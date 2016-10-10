@@ -61,48 +61,48 @@ O Swing é um framework que disponibiliza um conjunto de elementos gráficos par
 
 #### Tela Inicial
 O acesso ao sistema será liberado somente para pessoas autorizadas, nesta tela o usuário poderá entrar com seu login e senha para ter acesso ao sistema.
-![]()
+![](https://s9.postimg.org/elu3bt9hb/1_Tela_Login.png)
 
 #### Tela Principal
 Tela que é mostrada logo após fazer um login, a partir dela é possível acessar todas a outras funções acessado a barra de menus na parte superior da tela.
-![]()
+![](https://s9.postimg.org/r1qt5k2tb/2_Tela_Inicial.png)
 
 #### Tela Lista de Unidades
 Tela onde é listada todas as Unidade, ao clicar em uma das unidades você é redirecionado para a tela de Cadastrar/Alterar/Excluir Unidades.
-![]()
+![](https://s9.postimg.org/6vnb6o75r/3_Tela_Lista_de_Unidades.png)
 
 #### Tela Cadastrar/Alterar/Excluir Unidade
 Nessa tela será realizado o cadastro de uma unidade, o usuário entrará com os dados da unidade e em seguida terá que adicionar um Comandante e Subcomandante, que serão os responsáveis pela Unidade. Nesta tela também é feita a alteração dos dados da Unidades.
-![]()
+![](https://s9.postimg.org/nkor2l3r3/4_Tela_Cadastrar_Unidades.png)
 
 #### Tela Cadastro Viatura
 Nessa tela será realizado o cadastro das viaturas de uma Unidade, o usuário entrará com os dados do veículo e ao clicar em salvar o veículo será cadastrado.
-![]()
+![](https://s9.postimg.org/e1f294g8v/5_Tela_Cadastro_Viatura.png)
 
 #### Tela Editar Viaturas
 Nesta tela será possível visualizar uma listagem de Viaturas, e ao clicar em uma das Viaturas os dados aparecerão abaixo, e assim sendo possível editar esses dados e salvá-los.
-![]()
+![](https://s9.postimg.org/k3mozm4ov/6_Tela_Editar_Viaturas.png)
 
 #### Tela Cadastro Equipamento
 Nessa tela será possível cadastrar os materiais de uma Unidade, o usuário entrará com os dados do equipamento e ao clicar em salvar ele será cadastrado no sistema.
-![]()
+![](https://s9.postimg.org/e3yxvyjwf/7_Tela_Cadastro_Equipamento.png)
 
 #### Tela Editar Equipamento
 Tela onde será feita a edição de equipamentos. Na barra “Pesquisar” será digitado o nome do equipamento, na listagem abaixo ele será selecionado e assim podendo editá-lo ou excluí-lo.
-![]()
+![](https://s9.postimg.org/xac4z50e7/8_Tela_Editar_Equipamento.png)
 
 #### Tela Cadastro SCO
 Nessa tela será realizada a criação de um SCO, o usuário entrará com os dados do SCO e logo em seguida deverá adicionar os recursos na área “Adicionar recursos”.
-![]()
+![](https://s9.postimg.org/4m3s9nnlr/9_Tela_Cadastro_SCO.png)
 
 #### Tela Cadastro Equipe
 Nessa tela será realizado o cadastro das Equipes, o usuário entrará com os dados e ao clicar em salvar a Equipa será cadastrada.
-![]()
+![](https://s9.postimg.org/5pnwlm88v/10_Tela_Cadastro_Equipe.png)
 
 #### Tela Editar Equipe
 Tela onde será feita a edição de Equipe. Na barra “Pesquisar” será digitado o nome da Equipe, na listagem abaixo ele será selecionado e assim podendo editá-lo ou excluí-lo.
-![]()
+![](https://s9.postimg.org/uk7efot33/11_Tela_Editar_Equipe.png)
 
 #### Tela Alocação de Recursos (Equipamento e Viatura)
 Tela onde é feita a alocação das viaturas, partindo da lista de viaturas, e os equipamentos disponíveis para determinada viatura.
-![]()
+![](https://s9.postimg.org/hhbrwf2v3/12_Tela_Aloca_o_de_Recursos.png)
