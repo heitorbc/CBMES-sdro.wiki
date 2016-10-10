@@ -1,8 +1,6 @@
-# GERÊNCIA DE CONFIGURAÇÃO
+# METODOLOGIA
 
-## METODOLOGIA
-
-### INTRODUÇÃO
+## INTRODUÇÃO
 
 Como é dito na documentação da MPS, “O propósito do processo Gerência de Configuração é estabelecer e manter a integridade de todos os produtos de trabalho de um processo ou projeto e disponibilizá-los a todos os envolvidos. “
 
@@ -19,7 +17,7 @@ A Gerência de configuração está preocupada com as políticas, os procediment
 Dito isso é necessária utilizar controle de versão para nos ajudar no desenvolvimento, manutenção do código, entre outras coisas. O controle de versão é um sistema que registra as mudanças feitas em um arquivo ou um conjunto de arquivos ao longo do tempo de forma que você possa recuperar versões específicas. Para a escolha avaliamos o CSV, SVN e Git.
 
 
-### DIFERENÇAS ENTRE GIT, SVN E CVS
+## DIFERENÇAS ENTRE GIT, SVN E CVS
 
 #### CVS
 Foi um dos primeiros sistemas de controle de versão a ter fluxos alternativos de desenvolvimento e a permitir livre edição de arquivos somente-texto entre várias pessoas de um mesmo time ao mesmo tempo. A ideia de um repositório dentro das normas do cvs é no esquema de árvore, compreendendo um fluxo principal de desenvolvimento (chamado de trunk, ou tronco em português), fluxos alternativos de desenvolvimento (chamados de branches, ou galhos), em que são implementadas mudanças em separado do fluxo principal, e tags (etiquetas, que são revisões dos outros dois fluxos que não podem mais ser alteradas, ideais para indicar versões estáveis).
@@ -36,7 +34,7 @@ Como o git não é um servidor de arquitetura linear, é ideal para projetos em 
 Decidimos escolher o Git utilizando a solução GitHub, podendo ser feito também com a Bitbucket caso futuramente precisemos de deixar o código fechado, visto que é um software do corpo de bombeiros pode haver coisas que não possam ser públicas por motivos diversos.
 
 
-### DINÂMICAS DE TRABALHO
+## DINÂMICAS DE TRABALHO
 
 #### CENTRALIZADO
 Aqui, a equipe centraliza todo o seu trabalho em um único repositório e um único branch desse repositório (master). É bom para equipes que estão iniciando com o uso do git ou nunca usaram um versionador antes. Porém é muito simples e limitada.
@@ -70,7 +68,7 @@ Por exemplo, João criou uma branch, no repositório de seu projeto, para desenv
 As pull request também são um ótimo meio de discutir sobre o código, já que referenciam mudanças específicas no projeto. A equipe pode então discutir a contribuição de João e, se necessário, fazer mudanças ao código. E somente quando tudo estiver correto, a pull request será aceita, sendo feito, então, um merge da branch de João à branch master.
 
 
-### POLÍTICA DE TRABALHO
+## POLÍTICA DE TRABALHO
 
 #### CONTROLE DE PERMISSÕES DO REPOSITÓRIO
 Por segurança, existe a necessidade de controlar o acesso da equipe aos repositórios. Os membros da equipe devem ter permissão para leitura e escrita, mas não devem ter acesso às funções de administrador. Isso para evitar que qualquer acidente aconteça.
@@ -123,7 +121,7 @@ Existem padrões para a nomenclatura dos branches, dos usuários, para as mensag
 >> Para conveniência foi criado um arquivo shell script que une todos esses scripts sql em um único arquivo. E para ignorar esse arquivo que é gerado, foi criado um `.gitignore`.
 
 
-## ARQUITETURA
+# ARQUITETURA
 
 #### FERRAMENTAS UTILIZADAS
 
