@@ -57,10 +57,8 @@ Apresentamos nas figuras abaixo diagramas de classes e de uso para especificaç�
 * Equipamento – Todo e qualquer material pertencente ao corpo de bombeiros.
 * Unidade – Algo como um quartel do corpo de bombeiros.
 
-## Diagrama de Classe
 
-
-### Diagrama e Tabela de Caso de Uso
+### Casos de Uso
 #### Diretoria
 ![](https://s17.postimg.org/5qtxu4unz/Diretoria.png)
 
