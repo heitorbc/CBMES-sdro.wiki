@@ -4,7 +4,7 @@ Bem vindo ao wiki do projeto CBMES! Aqui você conseguirá encontra todas as inf
 
 1. [Gestão de Requisitos]()  
 2. [Projeto Detalhado]()  
-3. [Gestão de Configuração](https://github.com/heitorbc/CBMES-sdro/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o)  
+3. [Gestão de Configuração](https://github.com/heitorbc/CBMES-sdro/wiki/3---Gest%C3%A3o-de-Configura%C3%A7%C3%A3o)  
  3.1. [Metodologia](https://github.com/heitorbc/CBMES-sdro/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#metodologia)  
  3.1. 1. [Introdução](https://github.com/heitorbc/CBMES-sdro/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#introdu%C3%87%C3%83o)  
  3.1. 2. [Diferenças Entre - CVS, SVN e Git](https://github.com/heitorbc/CBMES-sdro/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o#diferen%C3%87as-entre-git-svn-e-cvs)  
