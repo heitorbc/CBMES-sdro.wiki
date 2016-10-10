@@ -3,7 +3,7 @@ O Corpo de Bombeiros Militar do Espírito Santo – CBMES, em eventos de grandes
 
 Com isso existe a necessidade de saber, quais recursos cada Unidade possui e quais estão disponíveis, pois existe a possibilidade de que de 10 viaturas de uma Unidade 4 estejam em manutenção, e assim a Diretoria de Operações realocar esses recursos ao Sistema de Comando de Incidentes - SCO. O SCO é uma Unidade temporária criada quando eventos de grandes proporções ocorrem, sendo ela a responsável por gerenciar os recursos de outras unidades e assim atender ao evento em questão e a Diretoria de Operações é a responsável por alocar recursos, dar início e fim aos SCO.
 
-Atualmente essa tarefa de realocação é feita de maneira manual, utilizando planilhas de Excel. CBMES buscando melhoria no controle de disponibilidade de Recursos Operacionais em tempo real, busca o desenvolvimento de um sistema para executar tarefas relativas ao gerenciamento de recursos. 
+Atualmente essa tarefa de realocação é feita de maneira manual, utilizando planilhas de Excel. CBMES buscando melhoria no controle de disponibilidade de Recursos Operacionais em tempo real, busca o desenvolvimento de um sistema para executar tarefas relativas ao gerenciamento de recursos.
 
 O sistema tem por propósito disponibilizar em tempo real a situação dos recursos para subsidiar a tomada de decisões em casos de eventos de grandes proporções. Após implementado o sistema permitirá uma resposta mais rápida aos eventos, através da composição e gerenciamento dos recursos operacionais otimizados pelo sistema e em tempo real, assim melhorando de forma visível a qualidade do atendimento à população por parte do CBMES.
 
@@ -13,7 +13,7 @@ O Corpo de Bombeiros Militar do Estado do Espírito Santo - CBMES, após reestru
 
 Dado que todos os recursos a serem realocados já constam no Banco de Dados do CBMES, tornou-se desnecessário a existência de CRUD’s de todos os recursos, pois o sistema proposto trata-se justamente de consultar o Banco de Dados do CBMES, informar que recursos X está alocado a SCO Y, não sendo necessário em nem um momento fazer alterações no Banco de Dados do CBMES, apenas consultas ao mesmo. Sendo assim somente existe a necessidade de um CRUD do SCO.
 
-A Diretoria de Operações pode compor um ou mais Sistema de Comando de Operações (SCO) durante a ocorrência de um grande evento. Para compor o SCO a diretoria verifica dentre os Recursos Operacionais, Pessoas, Viaturas e Equipamentos de uma Unidade Operacional de sua escolha e realiza a atribuição deste Recurso para o SCO a ser montado. 
+A Diretoria de Operações pode compor um ou mais Sistema de Comando de Operações (SCO) durante a ocorrência de um grande evento. Para compor o SCO a diretoria verifica dentre os Recursos Operacionais, Pessoas, Viaturas e Equipamentos de uma ou mais Unidades Operacionais de sua escolha e realiza a atribuição deste Recurso para o SCO a ser montado. 
 
 Para cadastrar um SCO é necessário informar o Nome do Evento, Comandante a frente do SCO em questão, quem é o responsável pela logística, data de início do SCO, não sendo necessário a informação previamente a da data de fim, pois o SCO continua em atividade enquanto ele for necessário, sendo assim não é possível definir previamente uma data de fim.
 
