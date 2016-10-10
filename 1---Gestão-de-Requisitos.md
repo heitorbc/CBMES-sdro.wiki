@@ -27,7 +27,20 @@ O sistema deverá ser web para facilitar o acesso e possuir uma fácil utilizaç
 | RF2           | O sistema deve,permitir o cadastro de SCO | RF1     |
 
 ### Requisitos Não Funcionais
-
+| Identificador | Descrição                                                                            | Depende |
+|---------------|--------------------------------------------------------------------------------------|---------|
+| RNF1          | Serviços Web,hospedados em servidor                                                  |         |
+| RNF2          | Banco de dados,persistente para armazenar os dados                                   | RNF1    |
+| RNF3          | Integridade e,segurança nos dados armazenados                                        | RNF2    |
+| RNF4          | Tempo máximo de,indisponibilidade deve ser de 30 minutos                             |         |
+| RNF5          | Autenticação de,Usuário para consumo de webservices do sistema por sistemas externos |         |
+| RNF6          | Integração com,SIARHES/SAFO para obtenção das informações de Militares               |         |
+| RNF7          | Integração com,o DEON para obtenção de informações do estado das Viaturas e Equipes  |         |
+| RNF8          | Use de Design,responsivo nas interfaces Gráficas                                     |         |
+| RNF9          | Compatibilidade,com sistemas Windows e Linux                                         |         |
+| RNF10         | Compatibilidade,mínima com navegadores Mozilla Firefox e Google Chrome               |         |
+| RNF11         | Divisão,arquitetural do sistema em camadas para desacoplamento                       |         |
+| RNF12         | Sistema deve,guardar um histórico das ocorrências                                    |         |
 
 ### Regras de Negócios
 
