@@ -73,7 +73,7 @@ Apresentamos nas figuras abaixo diagramas de classes e de uso para especificaç�
 
 ### Fluxos de Eventos Normais
 
-| Nome do Fluxo,de Eventos Normal | Precondição                      | Descrição                                                                                                                                                                               |
+| Nome do Fluxo de Eventos Normal | Precondição                      | Descrição                                                                                                                                                                               |
 |---------------------------------|----------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | Login                           |                                  | 1. É digitado o login, 2. É digitado a senha, 3. Sistema verifica se o login e a senha são validos,  4. É dado o acesso ao sistema                                                      |
 | Realocar Militar                | Já existir uma Unidade e um,SCO. | 1. Na tela de criação do SCO, 2. Selecionar militares que deseje realocar ao SCO, 3. Sistema verifica se esse militar já está alocado a outro,SCO, 4.Sistema,confirma realocação        |
