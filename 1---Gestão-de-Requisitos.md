@@ -43,7 +43,9 @@ O sistema deverá ser web para facilitar o acesso e possuir uma fácil utilizaç
 | RNF12         | Sistema deve,guardar um histórico das ocorrências                                    |         |
 
 ### Regras de Negócios
-
+| Identificador | Descrição                                                    | Depende |
+|---------------|--------------------------------------------------------------|---------|
+| RN1           | Um recurso não pode ser alocado para dois SCO ao mesmo tempo |         |
 
 
 # DIAGRAMAS PARA EXEMPLIFICAR O DOMÍNIO
