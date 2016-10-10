@@ -62,7 +62,7 @@ Nessa dinâmica, ao invés de todo o código do projeto estar centralizado em um
 Essa dinâmica combina muito com projetos open source, pois enquanto mantém o controle da versão oficial é possível aceitar contribuições de várias partes.
 
 
-### PULL REQUEST
+#### PULL REQUEST
 Esse workflow existe para ser combinado com alguns dos outros já citados. Ele apenas especifíca que novas contribuições podem (ou talvez devam) ser integradas ao projeto usando pull requests.
 
 Por exemplo, João criou uma branch, no repositório de seu projeto, para desenvolver uma nova funcionalidade. Ao terminar a funcionalidade, ele criará uma pull request solicitando que as suas mudanças sejam revistas e então integradas ao projeto oficial quando forem aceitas.
