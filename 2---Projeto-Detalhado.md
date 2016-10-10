@@ -6,6 +6,8 @@
 #### Diagrama de Implantação
 ![](https://s9.postimg.org/jj82z0a1b/Sem_t_tulo2.png)
 
+#### Diagrama de Visão
+![](https://s12.postimg.org/uzfqe44st/image.jpg)
 
 # DEFINIÇÃO DA ARQUITETURA DE SOFTWARE
 A arquitetura de software do sistema baseia-se em uma combinação dos estilos de Modelo de domínio e Padrão Camada de Serviço com a intenção de tornar a aplicação mais organizada e fácil manutenção. Inicialmente, três partições principais foram definidas para o sistema, procurando-se preservar a divisão em camadas do padrão MVC. Cada uma dessas camadas, por sua vez, está disposta da seguinte forma: Camada de Interface com Usuário (View), Camada de Lógica de Negócio (Control) e Camada de Persistência (Model). A Figura 3 mostra a arquitetura proposta.
