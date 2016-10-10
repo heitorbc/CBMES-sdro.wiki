@@ -92,11 +92,11 @@ Apresentamos nas figuras abaixo diagramas de classes e de uso para especificaç�
 | Realocar Viatura                            | 3. Sistema verifica que,essa viatura já está alocada a outro SCO     | 3.a. – Sistema informa o,problema, 3.b. – Realocação é cancelada |
 
 
-#### Diretoria
+### Diretoria
 ![](https://s17.postimg.org/5qtxu4unz/Diretoria.png)
 
-#### SCO
+### SCO
 ![](https://s17.postimg.org/lqcldoqpr/SCO.png)
 
-#### Unidade
+### Unidade
 ![](https://s17.postimg.org/jaarzu8n3/Unidade.png)
