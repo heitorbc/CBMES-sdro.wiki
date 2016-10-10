@@ -68,7 +68,6 @@ Apresentamos nas figuras abaixo diagramas de classes e de uso para especificaç�
 | Cadastrar,Equipe      |     I, A, E     | [I] O cadastro de Equipes é,feito a já mediante alocação de da mesma a um SCO [E] Não pode se excluir uma,equipe se está possuir recursos alocado a ela |            | Equipe, Unidade, SCO |
 | Cadastrar,SCO         |     I, A, E     | [I] O cadastro do SCO é,feito a já mediante alocação de recursos ao mesmo [E] Não pode se excluir uma,unidade se está possuir recursos alocado a ela    |            | SCO, Unidade, Equipe |
 
-
 #### Diretoria
 ![](https://s17.postimg.org/5qtxu4unz/Diretoria.png)
 
