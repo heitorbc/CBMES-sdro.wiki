@@ -62,5 +62,10 @@ Apresentamos nas figuras abaixo diagramas de classes e de uso para especifica√ß√
 
 ### Diagrama e Tabela de Caso de Uso
 #### Diretoria
+![](https://s17.postimg.org/5qtxu4unz/Diretoria.png)
+
 #### SCO
+![](https://s17.postimg.org/lqcldoqpr/SCO.png)
+
 #### Unidade
+![](https://s17.postimg.org/jaarzu8n3/Unidade.png)
