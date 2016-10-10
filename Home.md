@@ -2,15 +2,15 @@ Bem vindo ao wiki do projeto CBMES! Aqui você conseguirá encontra todas as inf
 
 #Sumário
 
-1. [Gestão de Requisitos]()
-2. [Projeto Detalhado]()
-3. [Gestão de Configuração](https://github.com/heitorbc/CBMES-sdro/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o)
+1. [Gestão de Requisitos]()  
+2. [Projeto Detalhado]()  
+3. [Gestão de Configuração](https://github.com/heitorbc/CBMES-sdro/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o)  
  3.1. [Metodologia]()
-  3.1. 1. [Introdução]()
-  3.1. 2. [Diferenças Entre - CVS, SVN e Git]()
-  3.1. 3. [Dinâmicas de Trabalho]()
-  3.1. 4. [Política de Trabalho]()
- 3.2. [Arquitetura]()
+ 3.1. 1. [Introdução]()  
+ 3.1. 2. [Diferenças Entre - CVS, SVN e Git]()  
+ 3.1. 3. [Dinâmicas de Trabalho]()  
+ 3.1. 4. [Política de Trabalho]()  
+ 3.2. [Arquitetura]()  
 
 1. [Gestão de Configuração (GCO, nível F)](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-(GCO,-n%C3%ADvel-F))  
  2.1. [Metodologia (AP 2.1, RAP 2, 3, 4)](https://github.com/gmatozinho/MimAcher/wiki/Gest%C3%A3o-de-Configura%C3%A7%C3%A3o-(GCO,-n%C3%ADvel-F)#metodologia-ap-21-rap-2-3-4)  
