@@ -59,14 +59,15 @@ Apresentamos nas figuras abaixo diagramas de classes e de uso para especificaç�
 
 
 ## Casos de Uso
-|      Caso de Uso      | Ações,Possíveis |                                                                       Observações                                                                       | Requisitos |        Classes       |
-|:---------------------:|:---------------:|:-------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------:|:--------------------:|
-| Cadastrar,Militar     |     I, A, E     |                                                                                                                                                         |            | Militar, Unidade     |
-| Cadastrar,Equipamento |     I, A, E     |                                                                                                                                                         |            | Equipamento, Unidade |
-| Cadastrar,Viatura     |     I, A, E     |                                                                                                                                                         |            | Viatura, Unidade     |
-| Cadastrar,Unidade     |     I, A, E     | [E] Não pode se excluir uma,unidade se está estiver alocada a um SCO                                                                                    |            | Unidade              |
-| Cadastrar,Equipe      |     I, A, E     | [I] O cadastro de Equipes é,feito a já mediante alocação de da mesma a um SCO [E] Não pode se excluir uma,equipe se está possuir recursos alocado a ela |            | Equipe, Unidade, SCO |
-| Cadastrar,SCO         |     I, A, E     | [I] O cadastro do SCO é,feito a já mediante alocação de recursos ao mesmo [E] Não pode se excluir uma,unidade se está possuir recursos alocado a ela    |            | SCO, Unidade, Equipe |
+|      Caso de Uso      | Ações,Possíveis |                                                                        Observações                                                                       | Requisitos |        Classes       |
+|:---------------------:|:---------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------:|:----------:|:--------------------:|
+| Cadastrar,Militar     |     I, A, E     |                                                                                                                                                          |            | Militar, Unidade     |
+| Cadastrar,Equipamento |     I, A, E     |                                                                                                                                                          |            | Equipamento, Unidade |
+| Cadastrar,Viatura     |     I, A, E     |                                                                                                                                                          |            | Viatura, Unidade     |
+| Cadastrar,Unidade     |     I, A, E     | [E] Não pode se excluir uma,unidade se está estiver alocada a um SCO                                                                                     |            | Unidade              |
+| Cadastrar,Equipe      |     I, A, E     | [I] O cadastro de Equipes é,feito a já mediante alocação de da mesma a um SCO  [E] Não pode se excluir uma,equipe se está possuir recursos alocado a ela |            | Equipe, Unidade, SCO |
+| Cadastrar,SCO         |     I, A, E     | [I] O cadastro do SCO é,feito a já mediante alocação de recursos ao mesmo  [E] Não pode se excluir uma,unidade se está possuir recursos alocado a ela    |            | SCO, Unidade, Equipe |
+
 
 #### Diretoria
 ![](https://s17.postimg.org/5qtxu4unz/Diretoria.png)
