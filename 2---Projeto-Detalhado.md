@@ -59,7 +59,7 @@ O Swing é um framework que disponibiliza um conjunto de elementos gráficos par
 
 # TELAS DO SISTEMA
 
-#### Tela Inicial
+#### Tela Login
 O acesso ao sistema será liberado somente para pessoas autorizadas, nesta tela o usuário poderá entrar com seu login e senha para ter acesso ao sistema.
 ![](https://s9.postimg.org/elu3bt9hb/1_Tela_Login.png)
 
