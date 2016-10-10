@@ -17,7 +17,7 @@ A Diretoria de Operações pode compor um ou mais Sistema de Comando de Operaç�
 
 Para cadastrar um SCO é necessário informar o Nome do Evento, Comandante a frente do SCO em questão, quem é o responsável pela logística, data de início do SCO, não sendo necessário a informação previamente a da data de fim, pois o SCO continua em atividade enquanto ele for necessário, sendo assim não é possível definir previamente uma data de fim.
 
-O sistema deverá ser web para facilitar o acesso e possuir uma fácil utilização.
+O sistema deverá ser desktop com atualização constante da base de dados, para facilitar o acesso e possuir uma fácil utilização.
 
 
 ### Requisitos Funcionais
