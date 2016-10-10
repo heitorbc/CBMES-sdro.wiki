@@ -58,7 +58,8 @@ Apresentamos nas figuras abaixo diagramas de classes e de uso para especificaç�
 * Unidade – Algo como um quartel do corpo de bombeiros.
 
 
-### Casos de Uso
+## Casos de Uso
+
 #### Diretoria
 ![](https://s17.postimg.org/5qtxu4unz/Diretoria.png)
 
