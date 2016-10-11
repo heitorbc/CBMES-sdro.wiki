@@ -43,9 +43,11 @@ O sistema deverá ser desktop com atualização constante da base de dados, para
 | RNF12         | Sistema deve,guardar um histórico das ocorrências                                    |         |
 
 ### Regras de Negócios
-| Identificador | Descrição                                                    | Depende |
-|---------------|--------------------------------------------------------------|---------|
-| RN1           | Um recurso não pode ser alocado para dois SCO ao mesmo tempo |         |
+| Identificador |                                            Descrição                                            | Depende |
+|:-------------:|:-----------------------------------------------------------------------------------------------:|:-------:|
+| RN1           | Um recurso não pode ser alocado a mais de um SCO.                                               |         |
+| RN2           | Os recursos só podem ser alocados a um SCO caso não estiverem sendo utilizados por uma unidade. |         |
+| RN3           | Somente o Diretor e o usuário SCO podem alocar recursos para o evento SCO.                      |         |
 
 
 # DIAGRAMAS PARA EXEMPLIFICAR O DOMÍNIO
