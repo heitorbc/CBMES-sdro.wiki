@@ -48,7 +48,7 @@ O sistema deverá ser desktop com atualização constante da base de dados, para
 | RN1           | Um recurso não pode ser alocado a mais de um SCO.                                                                                      |         |
 | RN2           | Os recursos só podem ser alocados a um SCO caso não estiverem sendo utilizados por uma unidade.                                        |         |
 | RN3           | Somente o Diretor e o usuário SCO podem alocar recursos para o evento SCO.                                                             |         |
-| RN4           | Em um SCO, os equipamentos usados em conjunto com uma viatura serão de uso exclusivo dela somente durante o período que o SCO existir. |         |
+| RN4           | Em um SCO, os equipamentos usados em conjunto com uma viatura serão de uso exclusivo dela somente durante o período que o SCO existir. | RN2     |
 
 
 # DIAGRAMAS PARA EXEMPLIFICAR O DOMÍNIO
