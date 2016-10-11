@@ -108,3 +108,32 @@ Tela onde será feita a edição de Equipe. Na barra “Pesquisar” será digit
 #### Tela Alocação de Recursos (Equipamento e Viatura)
 Tela onde é feita a alocação das viaturas, partindo da lista de viaturas, e os equipamentos disponíveis para determinada viatura.
 ![](https://s9.postimg.org/hhbrwf2v3/12_Tela_Aloca_o_de_Recursos.png)
+
+
+# DESCRIÇÃO DOS PADRÕES DE PROJETO UTILIZADOS
+
+### MVC
+É nada mais que um padrão de arquitetura de software, separando sua aplicação em 3 camadas. A camada de interação do usuário(view), a camada de manipulação dos dados(model) e a camada de controle(controller).
+
+* Model
+> Sempre que você pensar em manipulação de dados, pense em model. Ele é responsável pela leitura e escrita de dados, e também de suas validações.
+
+* View
+> Simples: a camada de interação com o usuário. Ela apenas faz a exibição dos dados.
+
+* Controller
+> O responsável por receber todas as requisições do usuário. Seus métodos chamados actions são responsáveis por uma página, controlando qual model usar e qual view será mostrado ao usuário.
+
+Exemplo de um diálogo informal das camadas MVC em uma aplicação Web
+
+* View - Fala Controller! O usuário acabou de pedir para acessar o Facebook! Pega os dados de login dele ai.
+* Controller - Blz. Já te mando a resposta. Ai model, meu parceiro, toma esses dados de login e verifica se ele loga.
+* Model - Os dados são válidos. Mandando a resposta de login.
+* Controller - Blz. View, o usuário informou os dados corretos. Vou mandar pra vc os dados dele e você carrega a página de perfil.
+* View - Vlw. Mostrando ao usuário.
+
+### DAO - Data Access Object
+Basicamente é objeto que abstrai tudo que for referente ao acesso a dados da aplicação. Por exemplo, é onde ficam o acesso JDBC em uma aplicação que use Banco de Dados.
+
+### Singleton
+É um padrão de projeto de software (do inglês Design Pattern). Este padrão garante a existência de apenas uma instância de uma classe, mantendo um ponto global de acesso ao seu objeto.
