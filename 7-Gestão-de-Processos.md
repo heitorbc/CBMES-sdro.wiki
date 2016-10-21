@@ -49,3 +49,6 @@ Porem na parte de gerenciamento essa abordagem sofre dos seguintes problemas:
 * 1 - O processo não é visível. Os gerentes precisam de entregas regulares para mensurar o progresso. Se os sistemas são desenvolvidos com rapidez, não é economicamente viável produzir documentos que reflitam cada uma das versões do sistema.
 
 * 2 - A estrutura do sistema tende a se degradar com a adição dos novos incrementos. A menos que tempo e dinheiro sejam dispendidos em refatoração para melhoria do software, as constantes mudanças tendem a corromper sua estrutura. Incorporar futuras mudanças do software torna-se cada vez mais difícil e oneroso.
+
+
+## Engenharia de Software Orientada a Reúso
