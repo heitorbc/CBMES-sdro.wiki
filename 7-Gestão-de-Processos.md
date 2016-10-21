@@ -41,10 +41,11 @@ Segundo SOMMERVILLE (2011) o desenvolvimento incrementai tem três vantagens imp
 * 1 - O custo de acomodar as mudanças nos requisitos do cliente é reduzido. A quantidade de análise e documentação
 a ser refeita é muito menor do que o necessário no modelo em cascata SOMMERVILLE (2011).
 
-* 2 - É mais fáci I obter feedback dos clientes sobre o desenvolvimento que foi feito. Os clientes podem fazer comentários
-sobre as demonstrações do software e ver o quanto foi implementado. Os clientes têm dificuldade em
-avaliar a evolução por meio de documentos de projeto de software SOMMERVILLE (2011).
+* 2 - É mais fáci I obter feedback dos clientes sobre o desenvolvimento que foi feito. Os clientes podem fazer comentários sobre as demonstrações do software e ver o quanto foi implementado. Os clientes têm dificuldade em avaliar a evolução por meio de documentos de projeto de software SOMMERVILLE (2011).
 
-* 3 - É possível obter entrega e implementação rápida de um software útil ao cliente, mesmo se toda a funcionalidade
-não for incluída. Os clientes podem usar e obter ganhos a partir do software inicial antes do que é possível
-com um processo em cascata SOMMERVILLE (2011).
+* 3 - É possível obter entrega e implementação rápida de um software útil ao cliente, mesmo se toda a funcionalidade não for incluída. Os clientes podem usar e obter ganhos a partir do software inicial antes do que é possível com um processo em cascata SOMMERVILLE (2011).
+
+Porem na parte de gerenciamento essa abordagem sofre dos seguintes problemas:
+* 1 - O processo não é visível. Os gerentes precisam de entregas regulares para mensurar o progresso. Se os sistemas são desenvolvidos com rapidez, não é economicamente viável produzir documentos que reflitam cada uma das versões do sistema.
+
+* 2 - A estrutura do sistema tende a se degradar com a adição dos novos incrementos. A menos que tempo e dinheiro sejam dispendidos em refatoração para melhoria do software, as constantes mudanças tendem a corromper sua estrutura. Incorporar futuras mudanças do software torna-se cada vez mais difícil e oneroso.
