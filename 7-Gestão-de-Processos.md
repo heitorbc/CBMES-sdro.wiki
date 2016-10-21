@@ -29,5 +29,20 @@ relacionamentos SOMMERVILLE (2011).
 
 * 5 - Operação e manutenção. Normalmente (embora não necessariamente), essa é a fase mais longa do ciclo de vida. O sistema é instalado e colocado em uso. A manutenção envolve a correção de erros que não foram descobertos em estágios iniciais do ciclo de vida, com melhora da implementação das unidades do sistema e ampliação de seus serviços em resposta às descobertas de novos requisitos SOMMERVILLE (2011).
 
-De modo geral, a finalização de cada estágio deve ser aprova, e somente será possivel avançar nos estágios após a finalização do estágio anterior.
+De modo geral, a finalização de cada estágio deve ser aprova, e somente será possível avançar nos estágios após a finalização do estágio anterior.
 
+
+## Desenvolvimento Incrementai
+O desenvolvimento incrementai é baseado na ideia de desenvolver uma implementação inicial, expô-la aos comentários dos usuários e continuar por meio da criação de várias versões até que um sistema adequado seja desenvolvido SOMMERVILLE (2011).
+
+Cada incremento ou versão do sistema incorpora alguma funcionalidade necessária para o cliente. Frequentemente, os incrementos iniciais incluem a funcionalidade mais importante ou mais urgente. Isso significa que o cliente pode avaliar o sistema em um estágio relativamente inicial do desenvolvimento para ver se ele oferece o que foi requisitado SOMMERVILLE (2011).
+
+Segundo SOMMERVILLE (2011) o desenvolvimento incrementai tem três vantagens importantes quando comparado ao modelo em cascata:
+* 1 - O custo de acomodar as mudanças nos requisitos do cliente é reduzido. A quantidade de análise e documentação
+a ser refeita é muito menor do que o necessário no modelo em cascata.
+* 2 - É mais fáci I obter feedback dos clientes sobre o desenvolvimento que foi feito. Os clientes podem fazer comentários
+sobre as demonstrações do software e ver o quanto foi implementado. Os clientes têm dificuldade em
+avaliar a evolução por meio de documentos de projeto de software.
+* 3 - É possível obter entrega e implementação rápida de um software útil ao cliente, mesmo se toda a funcionalidade
+não for incluída. Os clientes podem usar e obter ganhos a partir do software inicial antes do que é possível
+com um processo em cascata.
