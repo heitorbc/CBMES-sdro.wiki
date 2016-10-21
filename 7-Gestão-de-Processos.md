@@ -39,10 +39,12 @@ Cada incremento ou versão do sistema incorpora alguma funcionalidade necessári
 
 Segundo SOMMERVILLE (2011) o desenvolvimento incrementai tem três vantagens importantes quando comparado ao modelo em cascata:
 * 1 - O custo de acomodar as mudanças nos requisitos do cliente é reduzido. A quantidade de análise e documentação
-a ser refeita é muito menor do que o necessário no modelo em cascata.
+a ser refeita é muito menor do que o necessário no modelo em cascata SOMMERVILLE (2011).
+
 * 2 - É mais fáci I obter feedback dos clientes sobre o desenvolvimento que foi feito. Os clientes podem fazer comentários
 sobre as demonstrações do software e ver o quanto foi implementado. Os clientes têm dificuldade em
-avaliar a evolução por meio de documentos de projeto de software.
+avaliar a evolução por meio de documentos de projeto de software SOMMERVILLE (2011).
+
 * 3 - É possível obter entrega e implementação rápida de um software útil ao cliente, mesmo se toda a funcionalidade
 não for incluída. Os clientes podem usar e obter ganhos a partir do software inicial antes do que é possível
-com um processo em cascata.
+com um processo em cascata SOMMERVILLE (2011).
