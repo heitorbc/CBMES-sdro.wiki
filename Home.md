@@ -1,5 +1,7 @@
 Bem vindo ao wiki do projeto CBMES! Aqui você conseguirá encontra todas as informações sobre o projeto e sua documentação. Abaixo existe um sumário da documentação.
 
+http://www.bibliotecadigital.ufmg.br/dspace/bitstream/handle/1843/BUOS-94MMY9/andreyrochaduarte.pdf?sequence=1
+
 #Sumário
 
 1. [Gestão de Requisitos](https://github.com/heitorbc/CBMES-sdro/wiki/1---Gest%C3%A3o-de-Requisitos)  
