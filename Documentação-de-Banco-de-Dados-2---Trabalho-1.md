@@ -11,7 +11,6 @@ CREATE TABLE IF NOT EXISTS Unidade (
   PRIMARY KEY (idUnidade)  
 );
 
-
 -- -----------------------------------------------------
 -- Table Categoria
 -- -----------------------------------------------------
@@ -101,7 +100,6 @@ CREATE TABLE IF NOT EXISTS Viatura (
   idSCO INT NULL REFERENCES SCO(idSCO)
 );
 
-
 -- -----------------------------------------------------
 -- Table Empenho
 -- -----------------------------------------------------
@@ -113,7 +111,6 @@ CREATE TABLE IF NOT EXISTS Empenho (
   PRIMARY KEY (idEmpenho)  ,
   idEquipe INT NOT NULL REFERENCES Equipe(idEquipe)
 );
-
 
 -- -----------------------------------------------------
 -- Table Equipamento
@@ -129,13 +126,12 @@ CREATE TABLE IF NOT EXISTS Equipamento (
   idViatura INT NULL REFERENCES Viatura(idViatura)
 );
 
-
 --#########################################################
 --#########################################################
--- -----------------------------------------------------
--- Table SAFO_funcionario
--- -----------------------------------------------------
 
+-- -----------------------------------------------------
+-- Tables SAFO
+-- -----------------------------------------------------
 
  CREATE TABLE IF NOT EXISTS SAFO_lotacao (
     idLotacao SERIAL NOT NULL,
@@ -152,7 +148,6 @@ CREATE TABLE IF NOT EXISTS Equipamento (
     primary key (idLotacao)
 );
 
-
 CREATE TABLE IF NOT EXISTS SAFO_posto_graducao (
     idPostoGraducao SERIAL NOT NULL,
     data_ult_alteracao date NOT NULL,
@@ -163,7 +158,6 @@ CREATE TABLE IF NOT EXISTS SAFO_posto_graducao (
     numero_ordem VARCHAR(3),
     primary key (idPostoGraducao)
 );
-
 
 CREATE TABLE IF NOT EXISTS SAFO_funcionario (
   idFuncionario SERIAL NOT NULL ,
@@ -237,10 +231,8 @@ CREATE TABLE IF NOT EXISTS SAFO_funcionario (
   idLotacao INT NOT NULL REFERENCES SAFO_lotacao(idLotacao)
 );
 
-
 --#########################################################
 --#########################################################
-
 
 -- -----------------------------------------------------
 -- Table Militar
