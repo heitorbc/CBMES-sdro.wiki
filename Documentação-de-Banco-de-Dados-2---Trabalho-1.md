@@ -131,6 +131,7 @@ CREATE TABLE IF NOT EXISTS Equipamento (
 
 -- -----------------------------------------------------
 -- Tables SAFO
+-- Obs: são tabelas importadas de outro banco, cuja ele não temos acesso
 -- -----------------------------------------------------
 
  CREATE TABLE IF NOT EXISTS SAFO_lotacao (
