@@ -1,4 +1,87 @@
-8.2 INCLUSÃO DO SCRIPT PARA CRIAÇÃO DE TABELA E INSERÇÃO DOS DADOS
+# 1 - COMPONENTES
+Ricardo Sabaini e Tiago Assunção
+
+
+# 2 - INTRODUÇÃO E MOTIVAÇÃO
+O Corpo de Bombeiros Militar do Espírito Santo buscando melhoria no controle de disponibilidade de Recursos Operacionais em tempo real, busca o desenvolvimento de um sistema para executar tarefas relativas ao gerenciamento de viaturas, pessoas e equipamentos. Este documento irá apresentar a documentação do sistema para a implementação de um controle de Disponibilidade de pessoas, equipamentos e viaturas visando o controle em tempo real de utilização destes. O sistema tem por propósito disponibilizar em tempo real a situação de efetivo materiais e viaturas para subsidiar a tomada de decisões em casos de eventos de grande vulto (grandes incêndios, desabamentos, fortes chuvas, enchentes etc) na formação do Sistema de Comando de Incidentes (SCO) - estrutura não convencional durante o atendimento rotineiro - baseado nas informações que são atualizadas diariamente pelas equipes ao assumirem o serviço, pelos almoxarifes das unidades e pela diretoria de operações. Após implementado o sistema permitira uma resposta mais rápida aos eventos, através da composição e gerenciamento dos recursos operacionais otimizados pelo sistema e em tempo real.
+
+
+# 3 - MINI-MUNDO
+O Corpo de Bombeiros Militar do Espírito Santo – CBMES, em eventos de grandes proporções como por exemplo, grandes incêndios, desabamentos, fortes chuvas, enchentes, entre outros, possui a necessidade de realocar recursos (viaturas, bombeiros, equipamentos diversos) de outros Quartéis/Unidades e concentrá-los no atendimento e resolução da situação de maneira efetiva.
+
+Com isso existe a necessidade de saber, quais recursos cada Unidade possui e quais estão disponíveis, pois existe a possibilidade de que de 10 viaturas de uma Unidade 4 estejam em manutenção, e assim a Diretoria de Operações realocar esses recursos ao Sistema de Comando de Incidentes - SCO. O SCO é uma Unidade temporária criada quando eventos de grandes proporções ocorrem, sendo ela a responsável por gerenciar os recursos de outras unidades e assim atender ao evento em questão e a Diretoria de Operações é a responsável por alocar recursos, dar início e fim aos SCO.
+
+Atualmente essa tarefa de realocação é feita de maneira manual, utilizando planilhas de Excel. CBMES buscando melhoria no controle de disponibilidade de Recursos Operacionais em tempo real, busca o desenvolvimento de um sistema para executar tarefas relativas ao gerenciamento de recursos.
+
+O sistema tem por propósito disponibilizar em tempo real a situação dos recursos para subsidiar a tomada de decisões em casos de eventos de grandes proporções. Após implementado o sistema permitirá uma resposta mais rápida aos eventos, através da composição e gerenciamento dos recursos operacionais otimizados pelo sistema e em tempo real, assim melhorando de forma visível a qualidade do atendimento à população por parte do CBMES.
+
+
+# 4 - RASCUNHOS BÁSICOS DA INTERFACE (MOCKUPS)
+#### Tela Login
+O acesso ao sistema será liberado somente para pessoas autorizadas, nesta tela o usuário poderá entrar com seu login e senha para ter acesso ao sistema.
+![](https://s9.postimg.org/elu3bt9hb/1_Tela_Login.png)
+
+#### Tela Principal
+Tela que é mostrada logo após fazer um login, a partir dela é possível acessar todas a outras funções acessado a barra de menus na parte superior da tela.
+![](https://s9.postimg.org/r1qt5k2tb/2_Tela_Inicial.png)
+
+#### Tela Lista de Unidades
+Tela onde é listada todas as Unidade, ao clicar em uma das unidades você é redirecionado para a tela de Cadastrar/Alterar/Excluir Unidades.
+![](https://s9.postimg.org/6vnb6o75r/3_Tela_Lista_de_Unidades.png)
+
+#### Tela Cadastrar/Alterar/Excluir Unidade
+Nessa tela será realizado o cadastro de uma unidade, o usuário entrará com os dados da unidade e em seguida terá que adicionar um Comandante e Subcomandante, que serão os responsáveis pela Unidade. Nesta tela também é feita a alteração dos dados da Unidades.
+![](https://s9.postimg.org/nkor2l3r3/4_Tela_Cadastrar_Unidades.png)
+
+#### Tela Cadastro Viatura
+Nessa tela será realizado o cadastro das viaturas de uma Unidade, o usuário entrará com os dados do veículo e ao clicar em salvar o veículo será cadastrado.
+![](https://s9.postimg.org/e1f294g8v/5_Tela_Cadastro_Viatura.png)
+
+#### Tela Editar Viaturas
+Nesta tela será possível visualizar uma listagem de Viaturas, e ao clicar em uma das Viaturas os dados aparecerão abaixo, e assim sendo possível editar esses dados e salvá-los.
+![](https://s9.postimg.org/k3mozm4ov/6_Tela_Editar_Viaturas.png)
+
+#### Tela Cadastro Equipamento
+Nessa tela será possível cadastrar os materiais de uma Unidade, o usuário entrará com os dados do equipamento e ao clicar em salvar ele será cadastrado no sistema.
+![](https://s9.postimg.org/e3yxvyjwf/7_Tela_Cadastro_Equipamento.png)
+
+#### Tela Editar Equipamento
+Tela onde será feita a edição de equipamentos. Na barra “Pesquisar” será digitado o nome do equipamento, na listagem abaixo ele será selecionado e assim podendo editá-lo ou excluí-lo.
+![](https://s9.postimg.org/xac4z50e7/8_Tela_Editar_Equipamento.png)
+
+#### Tela Cadastro SCO
+Nessa tela será realizada a criação de um SCO, o usuário entrará com os dados do SCO e logo em seguida deverá adicionar os recursos na área “Adicionar recursos”.
+![](https://s9.postimg.org/4m3s9nnlr/9_Tela_Cadastro_SCO.png)
+
+#### Tela Cadastro Equipe
+Nessa tela será realizado o cadastro das Equipes, o usuário entrará com os dados e ao clicar em salvar a Equipa será cadastrada.
+![](https://s9.postimg.org/5pnwlm88v/10_Tela_Cadastro_Equipe.png)
+
+#### Tela Editar Equipe
+Tela onde será feita a edição de Equipe. Na barra “Pesquisar” será digitado o nome da Equipe, na listagem abaixo ele será selecionado e assim podendo editá-lo ou excluí-lo.
+![](https://s9.postimg.org/uk7efot33/11_Tela_Editar_Equipe.png)
+
+#### Tela Alocação de Recursos (Equipamento e Viatura)
+Tela onde é feita a alocação das viaturas, partindo da lista de viaturas, e os equipamentos disponíveis para determinada viatura.
+![](https://s9.postimg.org/hhbrwf2v3/12_Tela_Aloca_o_de_Recursos.png)
+
+
+# 5 - MODELO CONCEITUAL
+
+## 5.1 - NOTACAO ENTIDADE RELACIONAMENTO
+????????????????????????????????????????
+
+## 5.2 - NOTAÇÃO UML
+![](https://s15.postimg.org/gw8o82p6j/Sem_t_tulo.png)
+
+## 5.3 - DECISÕES DE PROJETO
+????????????????????????????????????????
+
+# 6 - MODELO LÓGICO
+![](https://s17.postimg.org/5rbt67pmn/Sem_t_tulo.png)
+
+
+# 7 - MODELO FÍSICO
 ```sql
 -- -----------------------------------------------------
 -- Table Unidade
@@ -248,6 +331,62 @@ CREATE TABLE IF NOT EXISTS Militar (
 );
 ```
 
+# 8 - INSERT APLICADO NAS TABELAS DO BANCO DE DADOS
+
+## 8.1 - DETALHAMENTO DAS INFORMAÇÕES
+
+
+8.2 INCLUSÃO DO SCRIPT PARA CRIAÇÃO DE TABELA E INSERÇÃO DOS DADOS
+??????????????????????????????????????????????????????????????????
+
+
+# 9 - TABELAS E PRINCIPAIS CONSULTAS
+
+# 9.1 - GERACAO DE DADOS (MÍNIMO DE 1,5 MILHÃO DE REGISTROS PARA PRINCIPAL RELAÇAO)
+```sql
+CREATE OR REPLACE FUNCTION random_string(INTEGER)
+RETURNS TEXT AS
+$BODY$
+SELECT array_to_string(
+    ARRAY (
+        SELECT substring(
+            'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz'
+            FROM (ceil(random()*62))::int FOR 1
+        )
+        FROM generate_series(1, $1)
+    ), 
+    ''
+)
+$BODY$
+LANGUAGE sql VOLATILE;
+
+################################################################################################
+
+CREATE or replace FUNCTION insert_viatura() RETURNS void AS $$
+BEGIN
+	FOR i IN 1..1300000 LOOP
+		INSERT INTO public.viatura(isalocado, iscbmes, prefixo, placa, marca, modelo, ano, capagua, cappessoas, idcategoria, idtipoviatura, idstatus, idtipocombustivel, idunidade, idequipe, idsco)
+		VALUES (false, false, random_string(4), random_string(5), random_string(10), random_string(10), 1+ round(random() * 2000), 1+ round(random() * 10),1+ round(random() * 8) , 1+ round(random() * 4),1+ round(random() * 19), 1+ round(random() * 3), 1+ round(random() * 7),1+ round(random() * 18), 1+ round(random() * 99), 1+ round(random() * 99));
+	END LOOP;
+END;
+$$ LANGUAGE 'plpgsql';
+
+select insert_viatura();
+
+################################################################################################
+
+CREATE or replace FUNCTION insert_equipamento() RETURNS void AS $$
+BEGIN
+	FOR i IN 1..1500000 LOOP
+		INSERT INTO public.equipamento(nome, marca, isalocado, idstatus, idunidade, idviatura)
+		VALUES (random_string(10),random_string(10),false, 1+ round(random() * 3), 1+ round(random() * 18),1 + round(random() * 90000));
+	END LOOP;
+END;
+$$ LANGUAGE 'plpgsql';
+
+select insert_equipamento();
+```
+
 9.2 SELECT DAS TABELAS COM PRIMEIROS 10 REGISTROS INSERIDOS
 ```sql
 SELECT * FROM categoria WHERE idcategoria < 11;
@@ -273,3 +412,14 @@ CREATE VIEW dados_essenciais_das_unidades AS SELECT nome, idcomandante, idsubcom
 CREATE VIEW dados_essenciais_das_equipamentos AS SELECT nome, marca, isalocado, idunidade, idviatura FROM equipamento;
 ```
 
+# 9.4 - LISTA DE CODIGOS DAS FUNÇÕES, ASSERÇOES E TRIGGERS
+
+# 9.5 - APLICAÇAO DE ÍNDICES E TESTES DE PERFORMANCE
+
+# 9.6 - ANÁLISE DOS DADOS COM ORANGE
+
+# 10 - ATUALIZAÇÃO DA DOCUMENTAÇÃO/ SLIDES E ENTREGA FINAL
+
+# 11 - DIFICULDADES ENCONTRADAS PELO GRUPO
+
+# 12 - FORMATACAO NO GIT: https://help.github.com/articles/basic-writing-and-formatting-syntax/
