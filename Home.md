@@ -2,6 +2,12 @@ Bem vindo ao wiki do projeto CBMES! Aqui você conseguirá encontra todas as inf
 
 http://www.bibliotecadigital.ufmg.br/dspace/bitstream/handle/1843/BUOS-94MMY9/andreyrochaduarte.pdf?sequence=1
 
+'''sql
+CREATE VIEW dados_essenciais_das_viaturas AS SELECT isalocado, iscbmes, marca, modelo, capagua, cappessoas FROM viatura;
+CREATE VIEW dados_essenciais_das_unidades AS SELECT nome, idcomandante, idsubcomandante FROM unidade;
+CREATE VIEW dados_essenciais_das_equipamentos AS SELECT nome, marca, isalocado, idunidade, idviatura FROM equipamento;
+'''
+
 #Sumário
 
 1. [Gestão de Requisitos](https://github.com/heitorbc/CBMES-sdro/wiki/1---Gest%C3%A3o-de-Requisitos)  
