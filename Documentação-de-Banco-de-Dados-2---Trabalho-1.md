@@ -75,7 +75,12 @@ Tela onde é feita a alocação das viaturas, partindo da lista de viaturas, e o
 ![](https://s15.postimg.org/gw8o82p6j/Sem_t_tulo.png)
 
 ## 5.3 - DECISÕES DE PROJETO
-????????????????????????????????????????
+> [atributo]: [descrição da decisão]
+> 
+> EXEMPLO:
+> a) Campo endereço: em nosso projeto optamos por um campo multivalorado e composto, pois a empresa 
+> pode possuir para cada departamento mais de uma localização... 
+> b) justifique!
 
 # 6 - MODELO LÓGICO
 ![](https://s17.postimg.org/5rbt67pmn/Sem_t_tulo.png)
