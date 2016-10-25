@@ -165,7 +165,6 @@ CREATE TABLE IF NOT EXISTS Equipe (
   idUnidade INT REFERENCES Unidade(idUnidade)
 );
 
-
 -- -----------------------------------------------------
 -- Table Viatura
 -- -----------------------------------------------------
