@@ -75,21 +75,19 @@ Tela onde é feita a alocação das viaturas, partindo da lista de viaturas, e o
 ![](https://s15.postimg.org/gw8o82p6j/Sem_t_tulo.png)
 
 ## 5.3 - DECISÕES DE PROJETO
-> [atributo]: [descrição da decisão]
-> 
+> [atributo]: [descrição da decisão] <br>
+
 > EXEMPLO:
-> 
-> a) Campo endereço: em nosso projeto optamos por um campo multivalorado e composto, pois a empresa 
-> pode possuir para cada departamento mais de uma localização...
-> 
-> b) justifique!
+> a) Campo endereço: em nosso projeto optamos por um campo multivalorado e composto, pois a empresa <br>
+> pode possuir para cada departamento mais de uma localização... <br>
+> b) justifique! <br>
 
 5.3 DESCRIÇÃO DOS DADOS
 
-> [Objeto]: [descrição do objeto]
- 
-> EXEMPLO:<br>
-> CLIENTE: Tabela que armazena as informações relativas ao cliente<br>
+> [Objeto]: [descrição do objeto] <br>
+
+> EXEMPLO: <br>
+> CLIENTE: Tabela que armazena as informações relativas ao cliente. <br>
 > CPF: campo que armazena o número de Cadastro de Pessoa Física para cada cliente da empresa. <br>
 
 
