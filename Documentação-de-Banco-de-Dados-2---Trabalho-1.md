@@ -87,8 +87,8 @@ Tela onde é feita a alocação das viaturas, partindo da lista de viaturas, e o
 5.3 DESCRIÇÃO DOS DADOS
 
 > [Objeto]: [descrição do objeto]
-
-> EXEMPLO:
+ 
+> EXEMPLO:<br>
 > CLIENTE: Tabela que armazena as informações relativas ao cliente<br>
 > CPF: campo que armazena o número de Cadastro de Pessoa Física para cada cliente da empresa. <br>
 
