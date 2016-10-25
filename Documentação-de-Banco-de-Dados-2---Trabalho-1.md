@@ -84,6 +84,69 @@ Tela onde é feita a alocação das viaturas, partindo da lista de viaturas, e o
 > 
 > b) justifique!
 
+5.3 DESCRIÇÃO DOS DADOS
+
+> [Objeto]: [descrição do objeto]
+
+> EXEMPLO:
+> CLIENTE: Tabela que armazena as informações relativas ao cliente<br>
+> CPF: campo que armazena o número de Cadastro de Pessoa Física para cada cliente da empresa. <br>
+
+
+EMPENHO: Tabela que armazena as informações relativas ao um empenho
+descricao: descrição do registro do uso de equipes de um SCO
+dataInicio: data de início do empenho.
+dataFim: data de fim do empenho.
+
+EQUIPE: Tabela que armazena as informações relativas a uma equipe
+descricao: conjunto de militares que atenderá um SCO
+
+MILITAR: Tabela que armazena as informações relativas a um militar
+isAlocado: valor booleano que indica se o militar está ou não disponível.
+
+SAFO_funcionario: Tabela que armazena as informações relativas a um funcionário
+data_ult_alteracao: data da última vez que foi feita a consulta ao banco externo
+usuario_ult_alteraca: ????????????????
+versao: versão da alteração
+
+SCO: 
+nome: nome do SCO
+dataInico: data de início
+dataFim: data de fim
+local: local do evento do SCO
+
+VIATURA: 
+isAlocado: valor booleano que informa se uma viatura está ou não alocada
+isCBMES: informa se um viatura é ou não do CBMES
+prefixo: códigos que identificam as viaturas
+placa: valor que identifica a placa do veículo
+marca: marca do veículo
+modelo: modelo do veículo
+ano: ano de fabricação do carro 
+capAgua: capacidade de água de um carro
+capPessoas: capacidade de pessoas do carro
+
+TIPOCOMBUSTIVEL: 
+descricao: descrição do tipo do combustível
+
+CATEGORIA: 
+descricao: descrição da categoria
+
+TIPOVIATURA: 
+descricao: descrição do tipo da viatura
+
+STATUS: 
+descricao: descrição do status
+
+UNIDADE: 
+nome: nome da unidade
+
+EQUIPAMENTE:
+nome: nome do equipamento
+marca: marca do equipamento
+isAlocado: valor que informa se o equipamento está ou não alocado
+
+
 # 6 - MODELO LÓGICO
 ![](https://s17.postimg.org/5rbt67pmn/Sem_t_tulo.png)
 
