@@ -78,6 +78,7 @@ Tela onde é feita a alocação das viaturas, partindo da lista de viaturas, e o
 > [atributo]: [descrição da decisão]
 > 
 > EXEMPLO:
+> 
 > a) Campo endereço: em nosso projeto optamos por um campo multivalorado e composto, pois a empresa 
 > pode possuir para cada departamento mais de uma localização... 
 > b) justifique!
