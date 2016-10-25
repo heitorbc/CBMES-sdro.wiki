@@ -380,7 +380,11 @@ SELECT array_to_string(
 $BODY$
 LANGUAGE sql VOLATILE;
 
+
+
 ################################################################################################
+
+
 
 CREATE or replace FUNCTION insert_viatura() RETURNS void AS $$
 BEGIN
