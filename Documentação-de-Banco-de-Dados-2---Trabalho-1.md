@@ -275,15 +275,14 @@ CREATE TABLE IF NOT EXISTS Equipamento (
   idViatura INT NULL REFERENCES Viatura(idViatura)
 );
 
+
 --#########################################################
 --#########################################################
-
 -- -----------------------------------------------------
--- Tables SAFO
--- Obs: são tabelas importadas de outro banco, cuja ele não temos acesso
+-- Table SAFO_funcionario
 -- -----------------------------------------------------
 
- CREATE TABLE IF NOT EXISTS SAFO_lotacao (
+CREATE TABLE IF NOT EXISTS SAFO_lotacao (
     idLotacao SERIAL NOT NULL,
     data_ult_alteracao DATE NOT NULL,
     usuario_ult_alteracao VARCHAR(150) NOT NULL,
@@ -381,8 +380,10 @@ CREATE TABLE IF NOT EXISTS SAFO_funcionario (
   idLotacao INT NOT NULL REFERENCES SAFO_lotacao(idLotacao)
 );
 
+
 --#########################################################
 --#########################################################
+
 
 -- -----------------------------------------------------
 -- Table Militar
@@ -394,6 +395,28 @@ CREATE TABLE IF NOT EXISTS Militar (
   idEquipe INT NOT NULL REFERENCES Equipe(idEquipe),
   SAFO_idfuncionario INT NOT NULL REFERENCES SAFO_funcionario(idFuncionario),
   idUnidade INT NOT NULL REFERENCES Unidade(idUnidade)
+);
+
+-- -----------------------------------------------------
+-- Table Usuario
+-- -----------------------------------------------------
+CREATE TABLE IF NOT EXISTS Usuario (
+  idUsuario SERIAL NOT NULL ,
+  login VARCHAR(50) NOT NULL,
+  senha VARCHAR(50) NOT NULL,
+  tipo_login INT NOT NULL,
+  idmilitar int not null,
+  PRIMARY KEY (idUsuario),
+  foreign key(idmilitar) references militar(idmilitar)
+);
+
+create table historicoPostoMilitar (
+	id serial not null,
+	id_militar int not null,
+	data_saida date not null,
+	nome_posto varchar(30) not null,
+	primary key(id),
+	foreign key(id_militar) references militar(idmilitar)
 );
 ```
 
