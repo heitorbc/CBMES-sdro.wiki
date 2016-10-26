@@ -528,6 +528,19 @@ CREATE VIEW dados_essenciais_das_equipamentos AS SELECT nome, marca, isalocado, 
 >     c) exemplo de dados para aplicação <br>
 >     d) resultados em forma de tabela/imagem <br>
 
+```sql
+CREATE OR REPLACE FUNCTION militar_log_posto()
+RETURNS trigger AS '
+BEGIN
+	IF NEW.posto_graduacao <> OLD.posto_graduacao THEN
+		INSERT INTO historicopostomilitar (id_militar, data_saida,nome_posto)
+		VALUES (new.idmilitar, current_timestamp,OLD.posto_graduacao);
+	END IF;
+	RETURN NEW;
+END;
+' LANGUAGE plpgsql;
+```
+
 ## 9.5 - APLICAÇAO DE ÍNDICES E TESTES DE PERFORMANCE
 > a) Lista de índices, tipos de índices com explicação de porque foram implementados <br>
 > b) Performance esperada VS Resultados obtidos <br>
