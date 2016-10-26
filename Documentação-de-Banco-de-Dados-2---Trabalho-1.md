@@ -548,13 +548,19 @@ CREATE VIEW dados_essenciais_das_equipamentos AS SELECT nome, marca, isalocado, 
 CREATE OR REPLACE FUNCTION militar_log_posto()
 RETURNS trigger AS '
 BEGIN
-	IF NEW.posto_graduacao <> OLD.posto_graduacao THEN
-		INSERT INTO historicopostomilitar (id_militar, data_saida,nome_posto)
-		VALUES (new.idmilitar, current_timestamp,OLD.posto_graduacao);
+	IF NEW.idpostograducao <> OLD.idpostograducao THEN
+		INSERT INTO historicopostomilitar(id_funcionario, data_saida,id_posto_graduacao)
+		VALUES(new.idfuncionario, current_timestamp,OLD.idpostograducao);
 	END IF;
 	RETURN NEW;
 END;
 ' LANGUAGE plpgsql;
+
+
+CREATE TRIGGER log_posto_militar
+	AFTER UPDATE ON safo_funcionario
+	FOR EACH ROW
+	EXECUTE PROCEDURE militar_log_posto();
 ```
 
 ## 9.5 - APLICAÇAO DE ÍNDICES E TESTES DE PERFORMANCE
