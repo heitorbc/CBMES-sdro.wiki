@@ -90,27 +90,33 @@ Tela onde é feita a alocação das viaturas, partindo da lista de viaturas, e o
 > CLIENTE: Tabela que armazena as informações relativas ao cliente. <br>
 > CPF: campo que armazena o número de Cadastro de Pessoa Física para cada cliente da empresa. <br>
 
+
 > EMPENHO: Tabela que armazena as informações relativas ao um empenho <br>
 > * descricao: descrição do registro do uso de equipes de um SCO <br>
 > * dataInicio: data de início do empenho. <br>
 > * dataFim: data de fim do empenho. <br>
 
+
 > EQUIPE: Tabela que armazena as informações relativas a uma equipe <br>
 > * descricao: conjunto de militares que atenderá um SCO <br>
 
+
 > MILITAR: Tabela que armazena as informações relativas a um militar <br>
 > * isAlocado: valor booleano que indica se o militar está ou não disponível. <br>
+
 
 > SAFO_funcionario: Tabela que armazena as informações relativas a um funcionário <br>
 > * data_ult_alteracao: data da última vez que foi feita a consulta ao banco externo <br>
 > * usuario_ult_alteraca: ???????????????? <br>
 > * versao: versão da alteração <br>
 
+
 > SCO:  <br>
 > * nome: nome do SCO <br>
 > * dataInico: data de início <br>
 > * dataFim: data de fim <br>
 > * local: local do evento do SCO <br>
+
 
 > VIATURA: <br>
 > * isAlocado: valor booleano que informa se uma viatura está ou não alocada <br>
@@ -123,20 +129,26 @@ Tela onde é feita a alocação das viaturas, partindo da lista de viaturas, e o
 > * capAgua: capacidade de água de um carro <br>
 > * capPessoas: capacidade de pessoas do carro <br>
 
+
 > TIPOCOMBUSTIVEL: <br>
 > * descricao: descrição do tipo do combustível <br>
+
 
 > CATEGORIA: <br>
 > * descricao: descrição da categoria <br>
 
+
 > TIPOVIATURA: <br>
 > * descricao: descrição do tipo da viatura <br>
+
 
 > STATUS: <br>
 > * descricao: descrição do status <br>
 
+
 > UNIDADE: <br>
 > * nome: nome da unidade <br>
+
 
 > EQUIPAMENTE: <br>
 > * nome: nome do equipamento <br>
