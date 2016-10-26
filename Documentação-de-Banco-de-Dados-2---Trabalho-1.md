@@ -88,29 +88,29 @@ Tela onde é feita a alocação das viaturas, partindo da lista de viaturas, e o
 
 > EXEMPLO: <br>
 > CLIENTE: Tabela que armazena as informações relativas ao cliente. <br>
-> CPF: campo que armazena o número de Cadastro de Pessoa Física para cada cliente da empresa. <br>
- <br>
+> CPF: campo que armazena o número de Cadastro de Pessoa Física para cada cliente da empresa. <br><br>
+
 > EMPENHO: Tabela que armazena as informações relativas ao um empenho <br>
 > * descricao: descrição do registro do uso de equipes de um SCO <br>
 > * dataInicio: data de início do empenho. <br>
-> * dataFim: data de fim do empenho. <br>
- <br>
+> * dataFim: data de fim do empenho. <br><br>
+
 > EQUIPE: Tabela que armazena as informações relativas a uma equipe <br>
-> * descricao: conjunto de militares que atenderá um SCO <br>
- <br>
+> * descricao: conjunto de militares que atenderá um SCO <br><br>
+
 > MILITAR: Tabela que armazena as informações relativas a um militar <br>
-> * isAlocado: valor booleano que indica se o militar está ou não disponível. <br>
+> * isAlocado: valor booleano que indica se o militar está ou não disponível. <br><br>
 
 > SAFO_funcionario: Tabela que armazena as informações relativas a um funcionário <br>
 > * data_ult_alteracao: data da última vez que foi feita a consulta ao banco externo <br>
 > * usuario_ult_alteraca: ???????????????? <br>
-> * versao: versão da alteração <br>
+> * versao: versão da alteração <br><br>
 
 > SCO:  <br>
 > * nome: nome do SCO <br>
 > * dataInico: data de início <br>
 > * dataFim: data de fim <br>
-> * local: local do evento do SCO <br>
+> * local: local do evento do SCO <br><br>
 
 > VIATURA: <br>
 > * isAlocado: valor booleano que informa se uma viatura está ou não alocada <br>
@@ -121,33 +121,27 @@ Tela onde é feita a alocação das viaturas, partindo da lista de viaturas, e o
 > * modelo: modelo do veículo <br>
 > * ano: ano de fabricação do carro <br>
 > * capAgua: capacidade de água de um carro <br>
-> * capPessoas: capacidade de pessoas do carro <br>
-
+> * capPessoas: capacidade de pessoas do carro <br><br>
 
 > TIPOCOMBUSTIVEL: <br>
-> * descricao: descrição do tipo do combustível <br>
-
+> * descricao: descrição do tipo do combustível <br><br>
 
 > CATEGORIA: <br>
-> * descricao: descrição da categoria <br>
-
+> * descricao: descrição da categoria <br><br>
 
 > TIPOVIATURA: <br>
-> * descricao: descrição do tipo da viatura <br>
-
+> * descricao: descrição do tipo da viatura <br><br>
 
 > STATUS: <br>
-> * descricao: descrição do status <br>
-
+> * descricao: descrição do status <br><br>
 
 > UNIDADE: <br>
-> * nome: nome da unidade <br>
-
+> * nome: nome da unidade <br><br>
 
 > EQUIPAMENTE: <br>
 > * nome: nome do equipamento <br>
 > * marca: marca do equipamento <br>
-> * isAlocado: valor que informa se o equipamento está ou não alocado <br>
+> * isAlocado: valor que informa se o equipamento está ou não alocado <br><br>
 
 
 # 6 - MODELO LÓGICO
