@@ -399,25 +399,19 @@ CREATE TABLE IF NOT EXISTS Militar (
 
 # 8 - INSERT APLICADO NAS TABELAS DO BANCO DE DADOS
 
-## 8.1 - DETALHAMENTO DAS INFORMAÇÕES
+## 8.1 - DETALHAMENTO DAS INFORMAÇÕES ?????????????????????????????????????????
 
-> Detalhamento sobre as informações e processo de obtenção ou geração dos dados. 
->
->    Referenciar todas as fontes referentes a : 
->
->    a) obtenção dos dados 
->
->    b) obtenção de códigos reutilizados 
->
->    c) fontes de estudo para desenvolvimento do projeto 
+> Detalhamento sobre as informações e processo de obtenção ou geração dos dados. <br>
+>    Referenciar todas as fontes referentes a : <br>
+>    a) obtenção dos dados <br>
+>    b) obtenção de códigos reutilizados <br>
+>    c) fontes de estudo para desenvolvimento do projeto <br>
 
-## 8.2 INCLUSÃO DO SCRIPT PARA CRIAÇÃO DE TABELA E INSERÇÃO DOS DADOS
+## 8.2 INCLUSÃO DO SCRIPT PARA CRIAÇÃO DE TABELA E INSERÇÃO DOS DADOS ??????????????????
 
-> a) inclusão das instruções para criação das tabelas e estruturas de amazenamento do BD
->
-> b) inclusão das instruções de inserção dos dados nas referidas tabelas
->
-> c) inclusão das instruções para execução de outros procedimentos necessários
+> a) inclusão das instruções para criação das tabelas e estruturas de amazenamento do BD <br>
+> b) inclusão das instruções de inserção dos dados nas referidas tabelas <br>
+> c) inclusão das instruções para execução de outros procedimentos necessários <br>
 
 # 9 - TABELAS E PRINCIPAIS CONSULTAS
 
