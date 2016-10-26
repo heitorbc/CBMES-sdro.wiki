@@ -425,13 +425,14 @@ CREATE TABLE IF NOT EXISTS Usuario (
   foreign key(idmilitar) references militar(idmilitar)
 );
 
-create table historicoPostoMilitar (
-	id serial not null,
-	id_militar int not null,
-	data_saida date not null,
-	nome_posto varchar(30) not null,
-	primary key(id),
-	foreign key(id_militar) references militar(idmilitar)
+CREATE TABLE historicoPostoMilitar (
+	id serial NOT NULL,
+	id_funcionario INT NOT NULL,
+	data_saida DATE NOT NULL,
+	id_posto_graduacao INT NOT NULL,
+	PRIMARY KEY(id),
+	PRIMARY KEY(id_funcionario) REFERENCES safo_funcionario(idfuncionario),
+	PRIMARY KEY(id_posto_graduacao) REFERENCES safo_posto_graducao(idpostograducao)
 );
 ```
 
