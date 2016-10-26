@@ -529,9 +529,9 @@ CREATE VIEW dados_essenciais_das_equipamentos AS SELECT nome, marca, isalocado, 
 >     d) resultados em forma de tabela/imagem <br>
 
 ## 9.5 - APLICAÇAO DE ÍNDICES E TESTES DE PERFORMANCE
-a) Lista de índices, tipos de índices com explicação de porque foram implementados <br>
-b) Performance esperada VS Resultados obtidos <br>
-c) Tabela de resultados comparando velocidades antes e depois da aplicação dos índices. <br>
+> a) Lista de índices, tipos de índices com explicação de porque foram implementados <br>
+> b) Performance esperada VS Resultados obtidos <br>
+> c) Tabela de resultados comparando velocidades antes e depois da aplicação dos índices. <br>
 
 ## 9.6 - ANÁLISE DOS DADOS COM ORANGE
 > a) aplicação de algoritmos e interpretação dos resultados <br>
