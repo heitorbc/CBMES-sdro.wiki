@@ -436,6 +436,7 @@ create table historicoPostoMilitar (
 > b) inclusão das instruções de inserção dos dados nas referidas tabelas <br>
 > c) inclusão das instruções para execução de outros procedimentos necessários <br>
 
+
 # 9 - TABELAS E PRINCIPAIS CONSULTAS
 
 ## 9.1 - GERACAO DE DADOS (MÍNIMO DE 1,5 MILHÃO DE REGISTROS PARA PRINCIPAL RELAÇAO)
@@ -521,10 +522,19 @@ CREATE VIEW dados_essenciais_das_equipamentos AS SELECT nome, marca, isalocado, 
 ```
 
 ## 9.4 - LISTA DE CODIGOS DAS FUNÇÕES, ASSERÇOES E TRIGGERS
+> Detalhamento sobre funcionalidade de cada código. <br>
+>     a) Objetivo <br>
+>     b) Código do objeto (função/trigger/asserção) <br>
+>     c) exemplo de dados para aplicação <br>
+>     d) resultados em forma de tabela/imagem <br>
 
 ## 9.5 - APLICAÇAO DE ÍNDICES E TESTES DE PERFORMANCE
+a) Lista de índices, tipos de índices com explicação de porque foram implementados <br>
+b) Performance esperada VS Resultados obtidos <br>
+c) Tabela de resultados comparando velocidades antes e depois da aplicação dos índices. <br>
 
 ## 9.6 - ANÁLISE DOS DADOS COM ORANGE
+> a) aplicação de algoritmos e interpretação dos resultados <br>
 
 # 10 - ATUALIZAÇÃO DA DOCUMENTAÇÃO/ SLIDES E ENTREGA FINAL
 
