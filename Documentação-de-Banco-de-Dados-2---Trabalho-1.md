@@ -2,8 +2,12 @@
 Ricardo Sabaini e Tiago Assunção
 
 
+
+
 # 2 - INTRODUÇÃO E MOTIVAÇÃO
 O Corpo de Bombeiros Militar do Espírito Santo buscando melhoria no controle de disponibilidade de Recursos Operacionais em tempo real, busca o desenvolvimento de um sistema para executar tarefas relativas ao gerenciamento de viaturas, pessoas e equipamentos. Este documento irá apresentar a documentação do sistema para a implementação de um controle de Disponibilidade de pessoas, equipamentos e viaturas visando o controle em tempo real de utilização destes. O sistema tem por propósito disponibilizar em tempo real a situação de efetivo materiais e viaturas para subsidiar a tomada de decisões em casos de eventos de grande vulto (grandes incêndios, desabamentos, fortes chuvas, enchentes etc) na formação do Sistema de Comando de Incidentes (SCO) - estrutura não convencional durante o atendimento rotineiro - baseado nas informações que são atualizadas diariamente pelas equipes ao assumirem o serviço, pelos almoxarifes das unidades e pela diretoria de operações. Após implementado o sistema permitira uma resposta mais rápida aos eventos, através da composição e gerenciamento dos recursos operacionais otimizados pelo sistema e em tempo real.
+
+
 
 
 # 3 - MINI-MUNDO
@@ -14,6 +18,8 @@ Com isso existe a necessidade de saber, quais recursos cada Unidade possui e qua
 Atualmente essa tarefa de realocação é feita de maneira manual, utilizando planilhas de Excel. CBMES buscando melhoria no controle de disponibilidade de Recursos Operacionais em tempo real, busca o desenvolvimento de um sistema para executar tarefas relativas ao gerenciamento de recursos.
 
 O sistema tem por propósito disponibilizar em tempo real a situação dos recursos para subsidiar a tomada de decisões em casos de eventos de grandes proporções. Após implementado o sistema permitirá uma resposta mais rápida aos eventos, através da composição e gerenciamento dos recursos operacionais otimizados pelo sistema e em tempo real, assim melhorando de forma visível a qualidade do atendimento à população por parte do CBMES.
+
+
 
 
 # 4 - RASCUNHOS BÁSICOS DA INTERFACE (MOCKUPS)
@@ -64,6 +70,8 @@ Tela onde será feita a edição de Equipe. Na barra “Pesquisar” será digit
 #### Tela Alocação de Recursos (Equipamento e Viatura)
 Tela onde é feita a alocação das viaturas, partindo da lista de viaturas, e os equipamentos disponíveis para determinada viatura.
 ![](https://s9.postimg.org/hhbrwf2v3/12_Tela_Aloca_o_de_Recursos.png)
+
+
 
 
 # 5 - MODELO CONCEITUAL
@@ -144,8 +152,12 @@ Tela onde é feita a alocação das viaturas, partindo da lista de viaturas, e o
 > * isAlocado: valor que informa se o equipamento está ou não alocado <br><br>
 
 
+
+
 # 6 - MODELO LÓGICO
 ![](https://s17.postimg.org/5rbt67pmn/Sem_t_tulo.png)
+
+
 
 
 # 7 - MODELO FÍSICO
@@ -278,10 +290,11 @@ CREATE TABLE IF NOT EXISTS Equipamento (
 
 --#########################################################
 --#########################################################
+
+
 -- -----------------------------------------------------
 -- Table SAFO_funcionario
 -- -----------------------------------------------------
-
 CREATE TABLE IF NOT EXISTS SAFO_lotacao (
     idLotacao SERIAL NOT NULL,
     data_ult_alteracao DATE NOT NULL,
@@ -420,10 +433,13 @@ create table historicoPostoMilitar (
 );
 ```
 
+
+
+
 # 8 - INSERT APLICADO NAS TABELAS DO BANCO DE DADOS
 
 ## 8.1 - DETALHAMENTO DAS INFORMAÇÕES ?????????????????????????????????????????
-
+Como foi o processo de obtenção dos dados? Qual a fonte para entender o problema a ser resolvido?
 > Detalhamento sobre as informações e processo de obtenção ou geração dos dados. <br>
 >    Referenciar todas as fontes referentes a : <br>
 >    a) obtenção dos dados <br>
@@ -431,10 +447,12 @@ create table historicoPostoMilitar (
 >    c) fontes de estudo para desenvolvimento do projeto <br>
 
 ## 8.2 INCLUSÃO DO SCRIPT PARA CRIAÇÃO DE TABELA E INSERÇÃO DOS DADOS ??????????????????
-
+Colocar os arquivos de criação do banco e os de inserção
 > a) inclusão das instruções para criação das tabelas e estruturas de amazenamento do BD <br>
 > b) inclusão das instruções de inserção dos dados nas referidas tabelas <br>
 > c) inclusão das instruções para execução de outros procedimentos necessários <br>
+
+
 
 
 # 9 - TABELAS E PRINCIPAIS CONSULTAS
@@ -458,9 +476,7 @@ $BODY$
 LANGUAGE sql VOLATILE;
 
 
-
 ################################################################################################
-
 
 
 CREATE or replace FUNCTION insert_viatura() RETURNS void AS $$
@@ -477,9 +493,7 @@ $$ LANGUAGE 'plpgsql';
 select insert_viatura();
 
 
-
 ################################################################################################
-
 
 
 CREATE or replace FUNCTION insert_equipamento() RETURNS void AS $$
@@ -549,8 +563,17 @@ END;
 ## 9.6 - ANÁLISE DOS DADOS COM ORANGE
 > a) aplicação de algoritmos e interpretação dos resultados <br>
 
+
+
+
 # 10 - ATUALIZAÇÃO DA DOCUMENTAÇÃO/ SLIDES E ENTREGA FINAL
 
+
+
+
 # 11 - DIFICULDADES ENCONTRADAS PELO GRUPO
+
+
+
 
 # 12 - FORMATACAO NO GIT: https://help.github.com/articles/basic-writing-and-formatting-syntax/
