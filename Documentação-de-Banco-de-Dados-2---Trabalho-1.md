@@ -77,12 +77,12 @@ Tela onde é feita a alocação das viaturas, partindo da lista de viaturas, e o
 ## 5.3 - DECISÕES DE PROJETO
 > [atributo]: [descrição da decisão] <br>
 
-> EXEMPLO:
+> EXEMPLO: <br>
 > a) Campo endereço: em nosso projeto optamos por um campo multivalorado e composto, pois a empresa <br>
 > pode possuir para cada departamento mais de uma localização... <br>
 > b) justifique! <br>
 
-5.3 DESCRIÇÃO DOS DADOS
+## 5.3 DESCRIÇÃO DOS DADOS
 
 > [Objeto]: [descrição do objeto] <br>
 
@@ -90,59 +90,58 @@ Tela onde é feita a alocação das viaturas, partindo da lista de viaturas, e o
 > CLIENTE: Tabela que armazena as informações relativas ao cliente. <br>
 > CPF: campo que armazena o número de Cadastro de Pessoa Física para cada cliente da empresa. <br>
 
+EMPENHO: Tabela que armazena as informações relativas ao um empenho <br>
+descricao: descrição do registro do uso de equipes de um SCO <br>
+dataInicio: data de início do empenho. <br>
+dataFim: data de fim do empenho. <br>
 
-EMPENHO: Tabela que armazena as informações relativas ao um empenho
-descricao: descrição do registro do uso de equipes de um SCO
-dataInicio: data de início do empenho.
-dataFim: data de fim do empenho.
+EQUIPE: Tabela que armazena as informações relativas a uma equipe <br>
+descricao: conjunto de militares que atenderá um SCO <br>
 
-EQUIPE: Tabela que armazena as informações relativas a uma equipe
-descricao: conjunto de militares que atenderá um SCO
+MILITAR: Tabela que armazena as informações relativas a um militar <br>
+isAlocado: valor booleano que indica se o militar está ou não disponível. <br>
 
-MILITAR: Tabela que armazena as informações relativas a um militar
-isAlocado: valor booleano que indica se o militar está ou não disponível.
+SAFO_funcionario: Tabela que armazena as informações relativas a um funcionário <br>
+data_ult_alteracao: data da última vez que foi feita a consulta ao banco externo <br>
+usuario_ult_alteraca: ???????????????? <br>
+versao: versão da alteração <br>
 
-SAFO_funcionario: Tabela que armazena as informações relativas a um funcionário
-data_ult_alteracao: data da última vez que foi feita a consulta ao banco externo
-usuario_ult_alteraca: ????????????????
-versao: versão da alteração
+SCO:  <br>
+nome: nome do SCO <br>
+dataInico: data de início <br>
+dataFim: data de fim <br>
+local: local do evento do SCO <br>
 
-SCO: 
-nome: nome do SCO
-dataInico: data de início
-dataFim: data de fim
-local: local do evento do SCO
+VIATURA: <br>
+isAlocado: valor booleano que informa se uma viatura está ou não alocada <br>
+isCBMES: informa se um viatura é ou não do CBMES <br>
+prefixo: códigos que identificam as viaturas <br>
+placa: valor que identifica a placa do veículo <br>
+marca: marca do veículo <br>
+modelo: modelo do veículo <br>
+ano: ano de fabricação do carro <br>
+capAgua: capacidade de água de um carro <br>
+capPessoas: capacidade de pessoas do carro <br>
 
-VIATURA: 
-isAlocado: valor booleano que informa se uma viatura está ou não alocada
-isCBMES: informa se um viatura é ou não do CBMES
-prefixo: códigos que identificam as viaturas
-placa: valor que identifica a placa do veículo
-marca: marca do veículo
-modelo: modelo do veículo
-ano: ano de fabricação do carro 
-capAgua: capacidade de água de um carro
-capPessoas: capacidade de pessoas do carro
+TIPOCOMBUSTIVEL: <br>
+descricao: descrição do tipo do combustível <br>
 
-TIPOCOMBUSTIVEL: 
-descricao: descrição do tipo do combustível
+CATEGORIA: <br>
+descricao: descrição da categoria <br>
 
-CATEGORIA: 
-descricao: descrição da categoria
+TIPOVIATURA: <br>
+descricao: descrição do tipo da viatura <br>
 
-TIPOVIATURA: 
-descricao: descrição do tipo da viatura
+STATUS: <br>
+descricao: descrição do status <br>
 
-STATUS: 
-descricao: descrição do status
+UNIDADE: <br>
+nome: nome da unidade <br>
 
-UNIDADE: 
-nome: nome da unidade
-
-EQUIPAMENTE:
-nome: nome do equipamento
-marca: marca do equipamento
-isAlocado: valor que informa se o equipamento está ou não alocado
+EQUIPAMENTE: <br>
+nome: nome do equipamento <br>
+marca: marca do equipamento <br>
+isAlocado: valor que informa se o equipamento está ou não alocado <br>
 
 
 # 6 - MODELO LÓGICO
