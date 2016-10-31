@@ -155,4 +155,6 @@ O Slack conta com milhares de integrações de outros serviços, como o popular 
 
 
 # REFERÊNCIAS
+
+####  Sociedade SOFTEX. MPS.BR - Melhoria de Processo do Software Brasileiro: Guia Geral MPS de Software. Disponível em <http://www.softex.br/wp-content/uploads/2013/07/MPS.BR_Guia_Geral_Software_2012-c-ISBN-1.pdf>. Acesso em: 25 out 2016.
 #### um documento feito pelo LEDS
