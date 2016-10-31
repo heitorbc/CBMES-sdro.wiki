@@ -117,25 +117,9 @@ De acordo com GAMMA (1998), MVC consiste em três tipos de objetos que compõem 
 
 GAMMA (1998) salienta que MVC desacopla visões e modelos estabelecendo um protocolo de subscrição/notificação entre eles. A visão deve assegurar que sua aparência reflita o estado do modelo, ao passo que, sempre que houver alterações nos dados do modelo, o mesmo notifica a visão que depende desses dados, de forma que essa visão possa se atualizar. Essa abordagem permite que sejam criadas diferentes visões para um mesmo modelo sem necessidade de alterá-lo, sendo esse um importante aspecto ao se tratar de aplicações web que, em sua maioria, são destinadas à utilização em múltiplas plataformas que podem demandar diferentes tratamentos de interface, enquanto preservam o mesmo modelo em um único servidor remoto ou em bases distribuídas.
 
-* Model
-> Sempre que você pensar em manipulação de dados, pense em model. Ele é responsável pela leitura e escrita de dados, e também de suas validações.
-
-* View
-> Simples: a camada de interação com o usuário. Ela apenas faz a exibição dos dados.
-
-* Controller
-> O responsável por receber todas as requisições do usuário. Seus métodos chamados actions são responsáveis por uma página, controlando qual model usar e qual view será mostrado ao usuário.
-
-Exemplo de um diálogo informal das camadas MVC em uma aplicação Web
-
-* View - Fala Controller! O usuário acabou de pedir para acessar o Facebook! Pega os dados de login dele ai.
-* Controller - Blz. Já te mando a resposta. Ai model, meu parceiro, toma esses dados de login e verifica se ele loga.
-* Model - Os dados são válidos. Mandando a resposta de login.
-* Controller - Blz. View, o usuário informou os dados corretos. Vou mandar pra vc os dados dele e você carrega a página de perfil.
-* View - Vlw. Mostrando ao usuário.
-
 ### DAO - Data Access Object
-Basicamente é objeto que abstrai tudo que for referente ao acesso a dados da aplicação. Por exemplo, é onde ficam o acesso JDBC em uma aplicação que use Banco de Dados.
+Segundo um artigo publicado pela Oracle em 2002, o DAO gerencia a conexão com a fonte de dados para obter e armazenar dados. O DAO implementa o mecanismo de acesso necessário para trabalhar com a fonte de dados. A fonte de dados pode ser um armazenamento persistente, um serviço externo, um repositório, ou um serviço de negócios. O componente de negócios que depende do DAO usa a interface mais simples exposta pelo DAO. O DAO oculta completamente os detalhes de implementação da fontes de dados. Isso permite que o DAO se adapte a diferentes esquemas de armazenamento sem afetar seus clientes ou componentes de negócios. Essencialmente, a DAO atua como um adaptador entre o componente e a fonte de dados.
+
 
 ### Singleton
 É um padrão de projeto de software (do inglês Design Pattern). Este padrão garante a existência de apenas uma instância de uma classe, mantendo um ponto global de acesso ao seu objeto.
@@ -147,3 +131,5 @@ Basicamente é objeto que abstrai tudo que for referente ao acesso a dados da ap
 
 #### GAMMA, Erich et al. Design Paterns: Elements of Reusable Object-Oriented Software. Reading: Addison-Wesley, 1998.
 #### SOMMERVILLE, Ian. Engenharia de Software. 6 ed. São Paulo: Addison Wesley, 2006.
+#### RUBY, Sam; THOMAS, Dave; HANSSON, David. Agile Web Development With Rails. 3 ed. Raleigh: The Pragmatic Bookshelf, 2009.
+#### DUARTE. Metodologia Rails: Análise Da Arquitetura Model View Controller Aplicada. Disponível em <http://www.bibliotecadigital.ufmg.br/dspace/bitstream/handle/1843/BUOS-94MMY9/andreyrochaduarte.pdf?sequence=1>. Acesso em: 25 out 2016.
