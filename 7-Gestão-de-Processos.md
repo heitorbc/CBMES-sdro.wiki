@@ -32,6 +32,7 @@ relacionamentos SOMMERVILLE (2011).
 De modo geral, a finalização de cada estágio deve ser aprova, e somente será possível avançar nos estágios após a finalização do estágio anterior.
 
 
+
 ## Desenvolvimento Incremental
 O desenvolvimento incrementai é baseado na ideia de desenvolver uma implementação inicial, expô-la aos comentários dos usuários e continuar por meio da criação de várias versões até que um sistema adequado seja desenvolvido SOMMERVILLE (2011).
 
@@ -71,3 +72,13 @@ Existem três tipos de componentes de software que podem ser usados em um proces
 * 2 - Coleções de objetos que são desenvolvidas como um pacote a ser integrado com um framework de componentes, como .NET ou J2EE.
 
 * 3 - Sistemas de software stand-alone configurados para uso em um ambiente particular.
+
+
+
+
+# Modelo Utilizado
+No desenvolvimento de nosso projeto estamos utilizando um pouco de cada modelo.
+
+No inicio do projeto planejamos e definimos tudo que deveria ser feito, como isso utilizando o Modelo em Cascata, porem ao logo do desenvolvimento fomos nos deparando com a necessidade de funcionalidades que não tínhamos previsto, sendo assim nessas partes especificas utilizamos o modelo Desenvolvimento Incremental. E por ultimo, como utilizamos alguns frameworks acabamos reutilizando códigos já prontos. 
+
+Dados a nossa forma de trabalho e a alguns imprevisto utilizamos os três modelos.
