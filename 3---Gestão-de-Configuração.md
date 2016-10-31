@@ -150,3 +150,9 @@ Toda vez que dermos um push no nosso repositório do GitHub, o Travis irá execu
 Slack é um software de comunicação de equipes com suporte a canais, conversas privadas, integração com serviços externos.
 
 O Slack conta com milhares de integrações de outros serviços, como o popular Trello. Você é notificado, por exemplo, sobre cards que mencionam seu nome ou prazos finais de tarefas que estão se aproximando, tudo isso diretamente no ambiente de discussão da sua equipe. Dito isso usaremos isso, mas integrado com o Travis, ou seja, aquela função do Travis de notificação por e-mail que foi citada acima agora essas notificações serão redirecionadas para o grupo do projeto no Slack, também deixando nossos e-mails mais limpos.
+
+
+
+
+# REFERÊNCIAS
+#### um documento feito pelo LEDS
