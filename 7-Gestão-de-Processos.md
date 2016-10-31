@@ -82,3 +82,10 @@ No desenvolvimento de nosso projeto estamos utilizando um pouco de cada modelo.
 No inicio do projeto planejamos e definimos tudo que deveria ser feito, como isso utilizando o Modelo em Cascata, porem ao logo do desenvolvimento fomos nos deparando com a necessidade de funcionalidades que não tínhamos previsto, sendo assim nessas partes especificas utilizamos o modelo Desenvolvimento Incremental. E por ultimo, como utilizamos alguns frameworks acabamos reutilizando códigos já prontos. 
 
 Dados a nossa forma de trabalho e a alguns imprevisto utilizamos os três modelos.
+
+
+
+
+# REFERENCIAS
+
+#### SOMMERVILLE, Ian. Engenharia de Software. 6 ed. São Paulo: Addison Wesley, 2006.
