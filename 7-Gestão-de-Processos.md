@@ -86,6 +86,6 @@ Dados a nossa forma de trabalho e a alguns imprevisto utilizamos os três modelo
 
 
 
-# REFERENCIAS
+# REFERÊNCIAS
 
 #### SOMMERVILLE, Ian. Engenharia de Software. 6 ed. São Paulo: Addison Wesley, 2006.
