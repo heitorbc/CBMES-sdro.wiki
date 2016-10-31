@@ -129,7 +129,8 @@ Segundo um artigo publicado pela Oracle em 2002, o DAO gerencia a conexão com a
 
 # REFERENCIAS
 
+#### DUARTE. Core J2EE Patterns - Data Access Object. Disponível em <http://www.oracle.com/technetwork/java/dataaccessobject-138824.html>. Acesso em: 25 out 2016.
+#### DUARTE. Metodologia Rails: Análise Da Arquitetura Model View Controller Aplicada. Disponível em <http://www.bibliotecadigital.ufmg.br/dspace/bitstream/handle/1843/BUOS-94MMY9/andreyrochaduarte.pdf?sequence=1>. Acesso em: 25 out 2016.
 #### GAMMA, Erich et al. Design Paterns: Elements of Reusable Object-Oriented Software. Reading: Addison-Wesley, 1998.
 #### SOMMERVILLE, Ian. Engenharia de Software. 6 ed. São Paulo: Addison Wesley, 2006.
 #### RUBY, Sam; THOMAS, Dave; HANSSON, David. Agile Web Development With Rails. 3 ed. Raleigh: The Pragmatic Bookshelf, 2009.
-#### DUARTE. Metodologia Rails: Análise Da Arquitetura Model View Controller Aplicada. Disponível em <http://www.bibliotecadigital.ufmg.br/dspace/bitstream/handle/1843/BUOS-94MMY9/andreyrochaduarte.pdf?sequence=1>. Acesso em: 25 out 2016.
