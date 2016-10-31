@@ -127,7 +127,7 @@ Segundo GAMMA (1998), o objetivo do Singleton "Garantir que uma classe tenha som
 
 
 
-# REFERENCIAS
+# REFERÊNCIAS
 
 #### DUARTE. Core J2EE Patterns - Data Access Object. Disponível em <http://www.oracle.com/technetwork/java/dataaccessobject-138824.html>. Acesso em: 25 out 2016.
 #### DUARTE. Metodologia Rails: Análise Da Arquitetura Model View Controller Aplicada. Disponível em <http://www.bibliotecadigital.ufmg.br/dspace/bitstream/handle/1843/BUOS-94MMY9/andreyrochaduarte.pdf?sequence=1>. Acesso em: 25 out 2016.
