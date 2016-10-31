@@ -122,7 +122,7 @@ Segundo um artigo publicado pela Oracle em 2002, o DAO gerencia a conexão com a
 
 
 ### Singleton
-É um padrão de projeto de software (do inglês Design Pattern). Este padrão garante a existência de apenas uma instância de uma classe, mantendo um ponto global de acesso ao seu objeto.
+Segundo GAMMA (1998), o objetivo do Singleton "Garantir que uma classe tenha somente uma instância e fornece um ponto global de acesso para a mesma".
 
 
 
