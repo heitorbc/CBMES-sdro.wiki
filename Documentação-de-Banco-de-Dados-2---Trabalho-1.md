@@ -77,20 +77,14 @@ Tela onde é feita a alocação das viaturas, partindo da lista de viaturas, e o
 # 5 - MODELO CONCEITUAL
 
 ## 5.1 - NOTACAO ENTIDADE RELACIONAMENTO
-??? NÃO FIZEMOS O MODELO CONCEITUAL ???
+
 
 ## 5.2 - NOTAÇÃO UML
 ![](https://s15.postimg.org/gw8o82p6j/Sem_t_tulo.png)
 
-## 5.3 - DECISÕES DE PROJETO ???????????????????????????????????????????????????????????????????????????
-Os tipos de campos que fogem ao padrão devem ser descritos e justificados.
+## 5.3 - DECISÕES DE PROJETO
 
-> [atributo]: [descrição da decisão] <br>
-
-> EXEMPLO: <br>
-> a) Campo endereço: em nosso projeto optamos por um campo multivalorado e composto, pois a empresa <br>
-> pode possuir para cada departamento mais de uma localização... <br>
-> b) justifique! <br>
+* Campo isCBMES: em nosso projeto optamos por um campo boolean na tabela Viatura, pois no corpo de bombeiros em casos de urgência existem viaturas que podem ser mandadas de outras partições do governos, por exemplo um ambulância do SUS. Por isso a necessidade de identificar se viatura X pertence ao corpo de bombeiros. <br>
 
 ## 5.4 DESCRIÇÃO DOS DADOS
 
@@ -113,7 +107,7 @@ Os tipos de campos que fogem ao padrão devem ser descritos e justificados.
 
 > SAFO_funcionario: Tabela que armazena as informações relativas a um funcionário <br>
 > * data_ult_alteracao: data da última vez que foi feita a consulta ao banco externo <br>
-> * usuario_ult_alteraca: ???????????????? <br>
+> * usuario_ult_alteraca: ultimo usuário a acessar o sistema e modifica-lo <br>
 > * versao: versão da alteração <br><br>
 
 > SCO:  <br>
