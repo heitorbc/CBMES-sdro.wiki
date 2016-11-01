@@ -533,20 +533,20 @@ EXECUTE PROCEDURE checkEquipamentoIsAlocado();
 
 ## 9.2 SELECT DAS TABELAS COM PRIMEIROS 10 REGISTROS INSERIDOS
 ```sql
-SELECT * FROM categoria LIMIT 11;
-SELECT * FROM empenho LIMIT 11;
-SELECT * FROM equipamento LIMIT 11;
-SELECT * FROM equipe LIMIT 11;
-SELECT * FROM militar LIMIT 11;
-SELECT * FROM safo_funcionario LIMIT 11;
-SELECT * FROM safo_lotacao LIMIT 11;
-SELECT * FROM safo_posto_graducao LIMIT 11;
-SELECT * FROM sco LIMIT 11;
-SELECT * FROM status LIMIT 11;
-SELECT * FROM tipocombustivel LIMIT 11;
-SELECT * FROM tipoviatura LIMIT 11;
-SELECT * FROM unidade LIMIT 11;
-SELECT * FROM viatura LIMIT 11;
+SELECT * FROM categoria LIMIT 10;
+SELECT * FROM empenho LIMIT 10;
+SELECT * FROM equipamento LIMIT 10;
+SELECT * FROM equipe LIMIT 10;
+SELECT * FROM militar LIMIT 10;
+SELECT * FROM safo_funcionario LIMIT 10;
+SELECT * FROM safo_lotacao LIMIT 10;
+SELECT * FROM safo_posto_graducao LIMIT 10;
+SELECT * FROM sco LIMIT 10;
+SELECT * FROM status LIMIT 10;
+SELECT * FROM tipocombustivel LIMIT 10;
+SELECT * FROM tipoviatura LIMIT 10;
+SELECT * FROM unidade LIMIT 10;
+SELECT * FROM viatura LIMIT 10;
 ```
 
 ## 9.3 SELECT DAS VISÕES COM PRIMEIROS 10 REGISTROS DA VIEW
