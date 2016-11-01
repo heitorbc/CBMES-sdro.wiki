@@ -7,4 +7,4 @@ Ainda estamos implementado isso. E não estamos conseguindo fazer a conexão do 
 
 
 # REFERÊNCIA
-MACHADO, SOUZA. Métricas e Qualidade de Software. Disponível em https://mmpsw.files.wordpress.com/2010/04/aula-12-qualidade-sw.pdf. Acesso em: 02 nov 2016.
+#### MACHADO, SOUZA. Métricas e Qualidade de Software. Disponível em https://mmpsw.files.wordpress.com/2010/04/aula-12-qualidade-sw.pdf. Acesso em: 02 nov 2016.
