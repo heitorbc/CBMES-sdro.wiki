@@ -435,13 +435,12 @@ CREATE TABLE historicoPostoMilitar (
 
 # 8 - INSERT APLICADO NAS TABELAS DO BANCO DE DADOS
 
-## 8.1 - DETALHAMENTO DAS INFORMAÇÕES ?????????????????????????????????????????
-Como foi o processo de obtenção dos dados? Qual a fonte para entender o problema a ser resolvido?
+## 8.1 - DETALHAMENTO DAS INFORMAÇÕES
 > Detalhamento sobre as informações e processo de obtenção ou geração dos dados. <br>
 >    Referenciar todas as fontes referentes a : <br>
->    a) obtenção dos dados <br>
->    b) obtenção de códigos reutilizados <br>
->    c) fontes de estudo para desenvolvimento do projeto <br>
+>    a) Todos os dados foram fornecidos pelo Corpo de Bombeiros Militar do Espírito Santo  <br>
+>    b) Todos os códigos reutilizados, foram fornecidos pelo Corpo de Bombeiros Militar do Espírito Santo - CBMES. Que no caso foram algumas tabelas que já constam no Banco de Dados do CBMES, e precisamos utiliza-las em nosso projeto. <br>
+>    c) Um de nosso membros trabalha no CBMES, por isso todas e informações obtidas foram por meio do mesmo. <br>
 
 ## 8.2 INCLUSÃO DO SCRIPT PARA CRIAÇÃO DE TABELA E INSERÇÃO DOS DADOS
 Link para os codigos SQL: https://goo.gl/o9INos
