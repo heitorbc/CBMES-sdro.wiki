@@ -443,11 +443,12 @@ Como foi o processo de obtenção dos dados? Qual a fonte para entender o proble
 >    b) obtenção de códigos reutilizados <br>
 >    c) fontes de estudo para desenvolvimento do projeto <br>
 
-## 8.2 INCLUSÃO DO SCRIPT PARA CRIAÇÃO DE TABELA E INSERÇÃO DOS DADOS ??????????????????
-Colocar os arquivos de criação do banco e os de inserção
-> a) inclusão das instruções para criação das tabelas e estruturas de amazenamento do BD <br>
-> b) inclusão das instruções de inserção dos dados nas referidas tabelas <br>
-> c) inclusão das instruções para execução de outros procedimentos necessários <br>
+## 8.2 INCLUSÃO DO SCRIPT PARA CRIAÇÃO DE TABELA E INSERÇÃO DOS DADOS
+Link para os codigos SQL: https://goo.gl/o9INos
+
+> a) Executar o arquivo denominado "0 - CreateBD" para criar as tabelas. <br>
+> b) Executar os arquivos na ordem de 1 até a 12. <br>
+> c) ATENÇÃO!!! Se for utilizar as funções de inserção de um milhão e meio de registros, favor não executar o arquivo 8 - "insert_viatura". <br>
 
 
 
