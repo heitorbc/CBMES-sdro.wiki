@@ -507,6 +507,30 @@ $$ LANGUAGE 'plpgsql';
 select insert_equipamento();
 ```
 
+``` sql
+CREATE OR REPLACE FUNCTION checkEquipamentoIsAlocado()  RETURNS TRIGGER AS '
+BEGIN
+	IF EXISTS (
+		Select
+			E.idequipamento
+			from equipamento as E
+			where isalocado = false and idviatura is not null
+			or isalocado = true and idviatura is null
+		) THEN
+			RAISE EXCEPTION ''Erro: Um Equipamento deve estar associado a uma viatura na alocacao!'';
+END IF;
+RETURN NULL;
+END
+'
+LANGUAGE 
+plpgsql;
+-------------------------------------------------------------------------------------------------------------------
+CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
+AFTER INSERT OR UPDATE OF isalocado ON equipamento
+FOR EACH ROW 
+EXECUTE PROCEDURE checkEquipamentoIsAlocado();
+```
+
 ## 9.2 SELECT DAS TABELAS COM PRIMEIROS 10 REGISTROS INSERIDOS
 ```sql
 SELECT * FROM categoria LIMIT 11;
