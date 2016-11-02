@@ -88,12 +88,6 @@ Tela onde é feita a alocação das viaturas, partindo da lista de viaturas, e o
 
 ## 5.4 DESCRIÇÃO DOS DADOS
 
-> [Objeto]: [descrição do objeto] <br>
-
-> EXEMPLO: <br>
-> CLIENTE: Tabela que armazena as informações relativas ao cliente. <br>
-> CPF: campo que armazena o número de Cadastro de Pessoa Física para cada cliente da empresa. <br><br>
-
 > EMPENHO: Tabela que armazena as informações relativas ao um empenho <br>
 > * descricao: descrição do registro do uso de equipes de um SCO <br>
 > * dataInicio: data de início do empenho. <br>
@@ -438,9 +432,9 @@ CREATE TABLE historicoPostoMilitar (
 ## 8.1 - DETALHAMENTO DAS INFORMAÇÕES
 > Detalhamento sobre as informações e processo de obtenção ou geração dos dados. <br>
 >    Referenciar todas as fontes referentes a : <br>
->    a) Todos os dados foram fornecidos pelo Corpo de Bombeiros Militar do Espírito Santo  <br>
->    b) Todos os códigos reutilizados, foram fornecidos pelo Corpo de Bombeiros Militar do Espírito Santo - CBMES. Que no caso foram algumas tabelas que já constam no Banco de Dados do CBMES, e precisamos utiliza-las em nosso projeto. <br>
->    c) Um de nosso membros trabalha no CBMES, por isso todas e informações obtidas foram por meio do mesmo. <br>
+>    a) Todos os dados foram fornecidos pelo Corpo de Bombeiros Militar do Espírito Santo. Processo de obtenção coloca reuniões com stakeholder. Parte dos dados foram coletadas de uma planilha do Excel ja existente. <br>
+>    b) Todos os códigos reutilizados, foram fornecidos pelo Corpo de Bombeiros Militar do Espírito Santo - CBMES. Que no caso foram algumas tabelas que já constam no Banco de Dados do CBMES, e parte de um sistema já existente. <br>
+>    c) Um de nosso membros trabalha no CBMES, por isso todas e informações obtidas foram por meio do mesmo. Foram feitas um total de 3 reuniões, e alongo delas nos foi passado as informações necessárias. <br>
 
 ## 8.2 INCLUSÃO DO SCRIPT PARA CRIAÇÃO DE TABELA E INSERÇÃO DOS DADOS
 Link para os codigos SQL: https://goo.gl/o9INos
