@@ -527,11 +527,6 @@ CREATE VIEW dados_essenciais_das_equipamentos AS SELECT nome, marca, isalocado, 
 ```
 
 ## 9.4 - LISTA DE CODIGOS DAS FUNÇÕES, ASSERÇOES E TRIGGERS
-> Detalhamento sobre funcionalidade de cada código. <br>
->     a) Objetivo <br>
->     b) Código do objeto (função/trigger/asserção) <br>
->     c) exemplo de dados para aplicação <br>
->     d) resultados em forma de tabela/imagem <br>
 
 ```sql
 CREATE OR REPLACE FUNCTION militar_log_posto()
