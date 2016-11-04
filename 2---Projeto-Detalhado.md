@@ -3,9 +3,6 @@
 #### Diagrama de Classes UML
 ![](https://s15.postimg.org/gw8o82p6j/Sem_t_tulo.png)
 
-#### Diagrama de Implantação
-![](https://s9.postimg.org/jj82z0a1b/Sem_t_tulo2.png)
-
 #### Diagrama de Visão
 ![](https://s12.postimg.org/uzfqe44st/image.jpg)
 
@@ -15,10 +12,6 @@ A arquitetura de software do sistema baseia-se em uma combinação dos estilos d
 O projeto deve ser fortemente orientado a baixo acoplamento e alta coesão, primando pela melhor separação de responsabilidades. Todo o projeto deverá ser feito utilizando uma arquitetura separada em camadas conforme apresentado como requisito não funcional, onde cada camada conterá apenas os algoritmos relacionados à sua responsabilidade.
 
 A camada de View (Interface) deve conter apenas as lógicas de telas, validações de campos, acionamentos de comandos, códigos para design de interface etc. A camada de Controle deve conter as lógicas de autenticação, auditoria, manutenção de usuários, lógicas não relacionadas a interfaces gráficas, regras de negócio, dados (comandos SQL ou para utilização de mecanismos de persistência ORM) e segurança. A camada de modelo conterá os objetos mapeados para a implementação contendo seus atributos e métodos para interação dos objetos.
-
-#### Arquitetura de Software
-![](https://s12.postimg.org/57sw49hkd/Sem_t_tulo3.png)
-
 
 # DESCRIÇÃO DA TECNOLOGIA UTILIZADA
 
