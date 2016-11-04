@@ -575,12 +575,21 @@ FOR EACH ROW
 EXECUTE PROCEDURE checkEquipamentoIsAlocado();
 ```
 
-## 9.5 - APLICAÇAO DE ÍNDICES E TESTES DE PERFORMANCE
+## 9.5 Backup do Banco de Dados <br>
+> Detalhamento do backup. <br>
+> a) Tempo <br>
+> b) Tamanho <br>
+> c) Teste de restauração (backup) <br>
+> d) Tempo para restauração <br>
+> e) Teste de restauração (script sql) <br>
+> f) Tempo para restauração (script sql) <br>
+
+## 9.6 - APLICAÇAO DE ÍNDICES E TESTES DE PERFORMANCE
 > a) Lista de índices, tipos de índices com explicação de porque foram implementados <br>
 > b) Performance esperada VS Resultados obtidos <br>
 > c) Tabela de resultados comparando velocidades antes e depois da aplicação dos índices. <br>
 
-## 9.6 - ANÁLISE DOS DADOS COM ORANGE
+## 9.7 - ANÁLISE DOS DADOS COM ORANGE
 > a) aplicação de algoritmos e interpretação dos resultados <br>
 
 
