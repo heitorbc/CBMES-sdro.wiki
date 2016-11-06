@@ -1,7 +1,11 @@
 #### 1. Apresentar a metodologia seguida para garantir a qualidade dos artefatos do projeto
 
+Citando a própria MPS, "O propósito do processo Garantia da Qualidade é assegurar que os produtos de trabalho e a execução dos processos estejam em conformidade com os planos, procedimentos e padrões estabelecidos". Para tal, nós utilizamos de diversos testes sobre o nosso sistema. 
+
 #### 2. Apresentar os testes utilizando BDD e TDD
-Ainda estamos implementado isso. E não estamos conseguindo fazer a conexão do GitHub com o Travis, sempre da erro em alguma coisa relacionado ao Maven.
+O que é um Teste Unitário?
+
+
 
 
 
