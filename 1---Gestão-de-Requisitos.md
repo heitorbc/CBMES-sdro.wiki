@@ -13,10 +13,13 @@ Dados o que a Gerência de Requisitos se propõe, existem resultados que se espe
 * GRE 5: Por falha de comunicação alguns dos requisitos eram redundantes em relação ao sistema que já se encontra em execução no CBMES. Sendo assim necessário reavaliar a real necessidade de alguns requisitos.
 
 Em relação aos atributos RAP são eles: 
-* RAP 5 - As informações e os recursos necessários para a execução do processo são identificados e disponibilizados; <br>
-* > Foi marcada um reunião com alguns membros do CBMES para que os mesmo nos passassem as informações necessárias.
-* RAP 11 - Os requisitos dos produtos de trabalho do processo são identificados; <br>
-* > Apos a obtenção das informações, a laboração dos requisitos foi feita.
+* RAP 5 - As informações e os recursos necessários para a execução do processo são identificados e disponibilizados;
+
+> Foi marcada um reunião com alguns membros do CBMES para que os mesmo nos passassem as informações necessárias.
+
+* RAP 11 - Os requisitos dos produtos de trabalho do processo são identificados;
+
+> Apos a obtenção das informações, a laboração dos requisitos foi feita.
 
 
 
