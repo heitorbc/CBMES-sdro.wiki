@@ -115,15 +115,15 @@ Apresentamos nas figuras abaixo diagramas de classes e de uso para especificaç�
 | Realocar Militar                | Já existir uma Unidade e um,SCO. | 1. Na tela de criação do SCO <br> 2. Selecionar militares que deseje realocar ao SCO <br> 3. Sistema verifica se esse militar já está alocado a outro SCO <br> 4. Sistema,confirma realocação        |
 | Realocar Equipamento            | Já existir uma Unidade e um,SCO. | 1. Na tela de criação do SCO <br> 2. Selecionar equipamentos que deseje realocar ao SCO <br> 3. Sistema verifica se esse equipamento já está alocado a outro SCO <br> 4. Sistema confirma realocação |
 | Realocar Viatura                | Já existir uma Unidade e um,SCO. | 1. Na tela de criação do SCO <br> 2. Selecionar viaturas que deseje realocar ao SCO <br> 3. Sistema verifica se essa viatura já está alocada a outro SCO <br> 4.Sistema confirma realocação         |
-| Desalocar Militar               |                                  | 1. Selecionar militares que deseje desalocar do SCO <br> 2.Sistema,confirma realocação                                                                                                      |
-| Desalocar Equipamento           |                                  | 1. Selecionar equipamento que deseje desalocar do SCO <br> 2.Sistema confirma realocação                                                                                                    |
-| Desalocar Viatura               |                                  | 1. Selecionar viaturas que deseje desalocar do SCO <br> 2.Sistema confirma realocação                                                                                                       |
+| Desalocar Militar               |                                  | 1. Selecionar militares que deseje desalocar do SCO <br> 2. Sistema,confirma realocação                                                                                                      |
+| Desalocar Equipamento           |                                  | 1. Selecionar equipamento que deseje desalocar do SCO <br> 2. Sistema confirma realocação                                                                                                    |
+| Desalocar Viatura               |                                  | 1. Selecionar viaturas que deseje desalocar do SCO <br> 2. Sistema confirma realocação                                                                                                       |
 
 
 ### Fluxos de Eventos Variantes
 | Nome do,Fluxo de Eventos Normal Relacionado | Variante                                                             | Descrição                                                        |
 |---------------------------------------------|----------------------------------------------------------------------|------------------------------------------------------------------|
-| Login                                       | 3. Sistema verifica o login e a senha <br> mas não valida                | 3.a. – Sistema informa o,problema <br> 3.b. – Login Cancelado        |
-| Realocar Militar                            | 3. Sistema verifica que,esse militar já está alocado a outro SCO     | 3.a. – Sistema informa o problema <br> 3.b. – Realocação é cancelada |
-| Realocar Equipamento                        | 3. Sistema verifica que,esse equipamento já está alocado a outro SCO | 3.a. – Sistema informa o problema <br> 3.b. – Realocação é cancelada |
-| Realocar Viatura                            | 3. Sistema verifica que,essa viatura já está alocada a outro SCO     | 3.a. – Sistema informa o problema <br> 3.b. – Realocação é cancelada |
+| Login                                       | 3. Sistema verifica o login e a senha <br> mas não valida                | 3.a. Sistema informa o,problema <br> 3.b. – Login Cancelado        |
+| Realocar Militar                            | 3. Sistema verifica que,esse militar já está alocado a outro SCO     | 3.a. Sistema informa o problema <br> 3.b. – Realocação é cancelada |
+| Realocar Equipamento                        | 3. Sistema verifica que,esse equipamento já está alocado a outro SCO | 3.a. Sistema informa o problema <br> 3.b. – Realocação é cancelada |
+| Realocar Viatura                            | 3. Sistema verifica que,essa viatura já está alocada a outro SCO     | 3.a. Sistema informa o problema <br> 3.b. – Realocação é cancelada |
