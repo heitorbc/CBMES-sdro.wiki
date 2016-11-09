@@ -90,7 +90,7 @@ Apresentamos nas figuras abaixo diagramas de classes e de uso para especificaç�
 * Equipamento – Todo e qualquer material pertencente ao corpo de bombeiros.
 * Unidade – Algo como um quartel do corpo de bombeiros.
 
-## Diagrama de Classe
+## Diagramas
 ![](https://s15.postimg.org/gw8o82p6j/Sem_t_tulo.png)
 
 ## Casos de Uso
@@ -125,6 +125,3 @@ Apresentamos nas figuras abaixo diagramas de classes e de uso para especificaç�
 | Realocar Militar                            | 3. Sistema verifica que,esse militar já está alocado a outro SCO     | 3.a. – Sistema informa o,problema, 3.b. – Realocação é cancelada |
 | Realocar Equipamento                        | 3. Sistema verifica que,esse equipamento já está alocado a outro SCO | 3.a. – Sistema informa o,problema, 3.b. – Realocação é cancelada |
 | Realocar Viatura                            | 3. Sistema verifica que,essa viatura já está alocada a outro SCO     | 3.a. – Sistema informa o,problema, 3.b. – Realocação é cancelada |
-
-
-### Casos de Uso
