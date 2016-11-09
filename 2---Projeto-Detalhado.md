@@ -1,10 +1,10 @@
 # DIAGRAMAS PARA EXEMPLIFICAR A SOLUÇÃO
 
 #### Diagrama de Classes UML
-![](https://s15.postimg.org/gw8o82p6j/Sem_t_tulo.png)
+![]()
 
 #### Diagrama de Visão
-![](https://s12.postimg.org/uzfqe44st/image.jpg)
+![]()
 
 # DEFINIÇÃO DA ARQUITETURA DE SOFTWARE
 A arquitetura de software do sistema baseia-se em uma combinação dos estilos de Modelo de domínio e Padrão Camada de Serviço com a intenção de tornar a aplicação mais organizada e fácil manutenção. Inicialmente, três partições principais foram definidas para o sistema, procurando-se preservar a divisão em camadas do padrão MVC. Cada uma dessas camadas, por sua vez, está disposta da seguinte forma: Camada de Interface com Usuário (View), Camada de Lógica de Negócio (Control) e Camada de Persistência (Model). A Figura 3 mostra a arquitetura proposta.
@@ -123,7 +123,11 @@ Segundo GAMMA (1998), o objetivo do Singleton "Garantir que uma classe tenha som
 # REFERÊNCIAS
 
 #### DUARTE. Core J2EE Patterns - Data Access Object. Disponível em <http://www.oracle.com/technetwork/java/dataaccessobject-138824.html>. Acesso em: 25 out 2016.
+
 #### DUARTE. Metodologia Rails: Análise Da Arquitetura Model View Controller Aplicada. Disponível em <http://www.bibliotecadigital.ufmg.br/dspace/bitstream/handle/1843/BUOS-94MMY9/andreyrochaduarte.pdf?sequence=1>. Acesso em: 25 out 2016.
+
 #### GAMMA, Erich et al. Design Paterns: Elements of Reusable Object-Oriented Software. Reading: Addison-Wesley, 1998.
+
 #### SOMMERVILLE, Ian. Engenharia de Software. 6 ed. São Paulo: Addison Wesley, 2006.
+
 #### RUBY, Sam; THOMAS, Dave; HANSSON, David. Agile Web Development With Rails. 3 ed. Raleigh: The Pragmatic Bookshelf, 2009.
