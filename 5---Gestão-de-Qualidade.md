@@ -19,4 +19,7 @@ Ferramentas utilizadas para fazer os testes e a qualidade de código
 
 
 # REFERÊNCIA
+
+#### SOFTEX. MPS.BR - Melhoria de Processo do Software Brasileiro: Guia Geral MPS de Software. Disponível em <http://www.softex.br/wp-content/uploads/2013/07/MPS.BR_Guia_Geral_Software_2012-c-ISBN-1.pdf>. Acesso em: 25 out 2016.
+
 #### MACHADO, SOUZA. Métricas e Qualidade de Software. Disponível em https://mmpsw.files.wordpress.com/2010/04/aula-12-qualidade-sw.pdf. Acesso em: 02 nov 2016.
