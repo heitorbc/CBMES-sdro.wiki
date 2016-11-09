@@ -6,7 +6,7 @@ Dados o que a Gerência de Requisitos se propõe, existem resultados que se espe
 
 * GQA 3 - Os problemas e as não-conformidades são identificados, registrados e comunicados;
 
-* GQA 4. Ações corretivas para as não-conformidades são estabelecidas e acompanhadas até as suas efetivas conclusões. Quando necessário, o escalamento das ações corretivas para níveis superiores é realizado, de forma a garantir sua solução; 
+* GQA 4 - Ações corretivas para as não-conformidades são estabelecidas e acompanhadas até as suas efetivas conclusões. Quando necessário, o escalamento das ações corretivas para níveis superiores é realizado, de forma a garantir sua solução; 
 
 Em relação aos atributos RAP são eles: 
 
