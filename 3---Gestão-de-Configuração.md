@@ -29,6 +29,8 @@ Dado o que se espera, nosso projeto utilizou dos seguintes GRE:
 ???????????????????????? O QUE SÃO ITENS DE CONFIGURAÇÃO ????????????????????????
 
 
+## GIT, SVN E CVS
+
 A Gerência de configuração está preocupada com as políticas, os procedimentos e as ferramentas utilizadas para gerenciar as mudanças de um software.  Essa possui as seguintes atividades:
 
 * Controle de mudanças (Change Management): monitorar as mudanças no software por consumidores ou desenvolvedores e avaliar se serão implementadas, levando em consideração custo e impacto.
@@ -42,7 +44,7 @@ A Gerência de configuração está preocupada com as políticas, os procediment
 Dito isso é necessária utilizar controle de versão para nos ajudar no desenvolvimento, manutenção do código, entre outras coisas. O controle de versão é um sistema que registra as mudanças feitas em um arquivo ou um conjunto de arquivos ao longo do tempo de forma que você possa recuperar versões específicas. Para a escolha avaliamos o CSV, SVN e Git.
 
 
-## DIFERENÇAS ENTRE GIT, SVN E CVS
+### DIFERENÇAS
 
 #### CVS
 Foi um dos primeiros sistemas de controle de versão a ter fluxos alternativos de desenvolvimento e a permitir livre edição de arquivos somente-texto entre várias pessoas de um mesmo time ao mesmo tempo. A ideia de um repositório dentro das normas do cvs é no esquema de árvore, compreendendo um fluxo principal de desenvolvimento (chamado de trunk, ou tronco em português), fluxos alternativos de desenvolvimento (chamados de branches, ou galhos), em que são implementadas mudanças em separado do fluxo principal, e tags (etiquetas, que são revisões dos outros dois fluxos que não podem mais ser alteradas, ideais para indicar versões estáveis).
