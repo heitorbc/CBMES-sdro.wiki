@@ -12,6 +12,10 @@ Dados o que a Gerência de Requisitos se propõe existem resultados que se esper
 
 * GRE 5: Por falha de comunicação alguns dos requisitos eram redundantes em relação ao sistema que já se encontra em execução no CBMES. Sendo assim necessário reavaliar a real necessidade de alguns requisitos.
 
+Em relação aos atributos RAP são eles: 
+* RAP 2 - Existe uma política organizacional estabelecida e mantida para o processo;
+* RAP 3 - A execução do processo é planejada;
+* RAP 4 - A execução do processo é monitorada e ajustes são realizados.
 
 
 
