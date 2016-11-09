@@ -24,7 +24,7 @@ Em relação aos atributos RAP são eles:
 
 # 2. Apresentar os testes utilizando BDD e TDD
 
-## Nos principais testes
+## Principais testes
 
 ## Ferramentas utilizadas para fazer os testes e a qualidade de código
 
