@@ -2,7 +2,32 @@
 
 ## INTRODUÇÃO
 
-Como é dito na documentação da MPS.BR, “O propósito do processo Gerência de Configuração é estabelecer e manter a integridade de todos os produtos de trabalho de um processo ou projeto e disponibilizá-los a todos os envolvidos. “
+Como é dito na documentação da MPS.BR, “O propósito do processo Gerência de Configuração é estabelecer e manter a integridade de todos os produtos de trabalho de um processo ou projeto e disponibilizá-los a todos os envolvidos.".
+
+Dados o que a Gerência de Requisitos se propõe existem resultados que se espere que se atinja, sendo eles:
+* GCO 1. Um Sistema de Gerência de Configuração é estabelecido e mantido;
+
+* GCO 2. Os itens de configuração são identificados com base em critérios
+estabelecidos;
+
+* GCO 3. Os itens de configuração sujeitos a um controle formal são colocados
+sob baseline;
+
+* GCO 4. A situação dos itens de configuração e das baselines é registrada ao
+longo do tempo e disponibilizada;
+
+* GCO 5. Modificações em itens de configuração são controladas;
+
+* GCO 6. O armazenamento, o manuseio e a liberação de itens de configuração
+e baselines são controlados;
+
+* GCO 7. Auditorias de configuração são realizadas objetivamente para
+assegurar que as baselines e os itens de configuração estejam
+íntegros, completos e consistentes. 
+
+Dado o que se espera, nosso projeto utilizou dos seguintes GRE:
+???????????????????????? O QUE SÃO ITENS DE CONFIGURAÇÃO ????????????????????????
+
 
 A Gerência de configuração está preocupada com as políticas, os procedimentos e as ferramentas utilizadas para gerenciar as mudanças de um software.  Essa possui as seguintes atividades:
 
@@ -157,4 +182,5 @@ O Slack conta com milhares de integrações de outros serviços, como o popular 
 # REFERÊNCIAS
 
 #### SOFTEX. MPS.BR - Melhoria de Processo do Software Brasileiro: Guia Geral MPS de Software. Disponível em <http://www.softex.br/wp-content/uploads/2013/07/MPS.BR_Guia_Geral_Software_2012-c-ISBN-1.pdf>. Acesso em: 25 out 2016.
+
 #### LEDS. Política de Versionamento com o Git. Disponível em <https://docs.google.com/document/d/1pK-mHVPaQ5UowujS13bHBMRMVQ0ydXvl1aH7N_c5hm8/pub>. Acesso em: 25 out 2016.
