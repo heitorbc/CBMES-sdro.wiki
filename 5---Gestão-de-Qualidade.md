@@ -1,27 +1,38 @@
-#### 1. Apresentar a metodologia seguida para garantir a qualidade dos artefatos do projeto
+# 1. Apresentar a metodologia seguida para garantir a qualidade dos artefatos do projeto
 
 Citando a própria MPS, "O propósito do processo Garantia da Qualidade é assegurar que os produtos de trabalho e a execução dos processos estejam em conformidade com os planos, procedimentos e padrões estabelecidos".
 
 Dados o que a Gerência de Requisitos se propõe, existem resultados que se espere que se atinja. Dado o que se espera, nosso projeto utilizou dos seguintes GRE:
 
+* GQA 3 - Os problemas e as não-conformidades são identificados, registrados e comunicados;
+
+* GQA 4. Ações corretivas para as não-conformidades são estabelecidas e acompanhadas até as suas efetivas conclusões. Quando necessário, o escalamento das ações corretivas para níveis superiores é realizado, de forma a garantir sua solução; 
+
+Em relação aos atributos RAP são eles: 
+
 * RAP 4 - Medidas são planejadas e coletadas para monitoração da execução do processo e ajustes são realizados;
+
 * RAP 10 - A aderência dos processos executados às descrições de processo, padrões e procedimentos é avaliada objetivamente e são tratadas as não conformidades;
+
 * RAP 13 - Os produtos de trabalho são colocados em níveis apropriados de controle;
-* RAP 14 - Os produtos de trabalho são avaliados objetivamente com relação aos padrões, procedimentos e requisitos aplicáveis e são tratadas as não conformidades.
 
-O que é um Teste Unitário?
+* RAP 14 - Os produtos de trabalho são avaliados objetivamente com relação aos padrões, procedimentos e requisitos
+aplicáveis e são tratadas as não conformidades.
 
-O que é um BDD?
+## O que é um Teste Unitário?
 
-O que é um TDD?
+## O que é um BDD?
 
-Qualidade no Código - Clean Code
+## O que é um TDD?
 
-#### 2. Apresentar os testes utilizando BDD e TDD
+## Qualidade no Código - Clean Code
 
-Nos principais testes
+# 2. Apresentar os testes utilizando BDD e TDD
 
-Ferramentas utilizadas para fazer os testes e a qualidade de código
+## Nos principais testes
+
+## Ferramentas utilizadas para fazer os testes e a qualidade de código
+
 
 
 
