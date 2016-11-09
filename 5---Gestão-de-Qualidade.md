@@ -1,6 +1,13 @@
 #### 1. Apresentar a metodologia seguida para garantir a qualidade dos artefatos do projeto
 
-Citando a própria MPS, "O propósito do processo Garantia da Qualidade é assegurar que os produtos de trabalho e a execução dos processos estejam em conformidade com os planos, procedimentos e padrões estabelecidos". Para tal, utilizamos de testes sobre o nosso sistema. 
+Citando a própria MPS, "O propósito do processo Garantia da Qualidade é assegurar que os produtos de trabalho e a execução dos processos estejam em conformidade com os planos, procedimentos e padrões estabelecidos".
+
+Dados o que a Gerência de Requisitos se propõe, existem resultados que se espere que se atinja. Dado o que se espera, nosso projeto utilizou dos seguintes GRE:
+
+* RAP 4 - Medidas são planejadas e coletadas para monitoração da execução do processo e ajustes são realizados;
+* RAP 10 - A aderência dos processos executados às descrições de processo, padrões e procedimentos é avaliada objetivamente e são tratadas as não conformidades;
+* RAP 13 - Os produtos de trabalho são colocados em níveis apropriados de controle;
+* RAP 14 - Os produtos de trabalho são avaliados objetivamente com relação aos padrões, procedimentos e requisitos aplicáveis e são tratadas as não conformidades.
 
 O que é um Teste Unitário?
 
