@@ -5,28 +5,7 @@
 
 Como é dito na documentação da MPS.BR, “O propósito do processo Gerência de Configuração é estabelecer e manter a integridade de todos os produtos de trabalho de um processo ou projeto e disponibilizá-los a todos os envolvidos.".
 
-Dados o que a Gerência de Requisitos se propõe existem resultados que se espere que se atinja, sendo eles:
-* GCO 1. Um Sistema de Gerência de Configuração é estabelecido e mantido;
-
-* GCO 2. Os itens de configuração são identificados com base em critérios
-estabelecidos;
-
-* GCO 3. Os itens de configuração sujeitos a um controle formal são colocados
-sob baseline;
-
-* GCO 4. A situação dos itens de configuração e das baselines é registrada ao
-longo do tempo e disponibilizada;
-
-* GCO 5. Modificações em itens de configuração são controladas;
-
-* GCO 6. O armazenamento, o manuseio e a liberação de itens de configuração
-e baselines são controlados;
-
-* GCO 7. Auditorias de configuração são realizadas objetivamente para
-assegurar que as baselines e os itens de configuração estejam
-íntegros, completos e consistentes. 
-
-Dado o que se espera, nosso projeto utilizou dos seguintes GRE:
+Dados o que a Gerência de Requisitos se propõe existem resultados que se espere que se atinja. Dado o que se espera, nosso projeto utilizou dos seguintes GRE:
 > ???????????????????????? O QUE SÃO ITENS DE CONFIGURAÇÃO ????????????????????????
 
 
