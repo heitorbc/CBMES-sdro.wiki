@@ -1,4 +1,4 @@
-# 1. Apresentar a metodologia seguida para garantir a qualidade dos artefatos do projeto
+# Apresentar a metodologia seguida para garantir a qualidade dos artefatos do projeto
 
 Citando a própria MPS, "O propósito do processo Garantia da Qualidade é assegurar que os produtos de trabalho e a execução dos processos estejam em conformidade com os planos, procedimentos e padrões estabelecidos".
 
@@ -22,7 +22,7 @@ Em relação aos atributos RAP são eles:
 
 ## Qualidade no Código - Clean Code
 
-# 2. Apresentar os testes utilizando BDD e TDD
+# Apresentar os testes utilizando BDD e TDD
 
 ## Principais testes
 
