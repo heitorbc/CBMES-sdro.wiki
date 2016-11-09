@@ -13,6 +13,12 @@ O projeto deve ser fortemente orientado a baixo acoplamento e alta coesão, prim
 
 A camada de View (Interface) deve conter apenas as lógicas de telas, validações de campos, acionamentos de comandos, códigos para design de interface etc. A camada de Controle deve conter as lógicas de autenticação, auditoria, manutenção de usuários, lógicas não relacionadas a interfaces gráficas, regras de negócio, dados (comandos SQL ou para utilização de mecanismos de persistência ORM) e segurança. A camada de modelo conterá os objetos mapeados para a implementação contendo seus atributos e métodos para interação dos objetos.
 
+#### Diagrama de Arquitetura
+![]()
+
+
+
+
 # DESCRIÇÃO DA TECNOLOGIA UTILIZADA
 
 Nesta seção descrevemos objetivamente as tecnologias utilizadas na primeira parte do desenvolvimento do projeto.
