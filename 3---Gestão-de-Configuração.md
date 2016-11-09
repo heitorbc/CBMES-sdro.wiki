@@ -1,5 +1,6 @@
 # METODOLOGIA
 
+
 ## INTRODUÇÃO
 
 Como é dito na documentação da MPS.BR, “O propósito do processo Gerência de Configuração é estabelecer e manter a integridade de todos os produtos de trabalho de um processo ou projeto e disponibilizá-los a todos os envolvidos.".
@@ -51,7 +52,6 @@ Foi um dos primeiros sistemas de controle de versão a ter fluxos alternativos d
 
 Utiliza uma arquitetura cliente-servidor em que todo o código é centralizado. Ideal para desenvolvimento linear, cujos projetos estejam em fase de manutenção ou pequenos melhoramentos.
 
-
 #### SVN
 É a evolução do modelo do CVS que resolve bem várias limitações do CVS, como a introdução dos comandos Rename e Move, que não apenas renomeia/move o arquivo como mantém seu histórico de alterações, o comando Commit (de envio de arquivos) ser verdadeiramente atômico, suportando rollbacks em caso de falhas e versionamento de arquivos não suportados pelo cvs, como links simbólicos.
 
@@ -86,14 +86,12 @@ Nessa dinâmica, ao invés de todo o código do projeto estar centralizado em um
 
 Essa dinâmica combina muito com projetos open source, pois enquanto mantém o controle da versão oficial é possível aceitar contribuições de várias partes.
 
-
 #### PULL REQUEST
 Esse workflow existe para ser combinado com alguns dos outros já citados. Ele apenas especifíca que novas contribuições podem (ou talvez devam) ser integradas ao projeto usando pull requests.
 
 Por exemplo, João criou uma branch, no repositório de seu projeto, para desenvolver uma nova funcionalidade. Ao terminar a funcionalidade, ele criará uma pull request solicitando que as suas mudanças sejam revistas e então integradas ao projeto oficial quando forem aceitas.
 
 As pull request também são um ótimo meio de discutir sobre o código, já que referenciam mudanças específicas no projeto. A equipe pode então discutir a contribuição de João e, se necessário, fazer mudanças ao código. E somente quando tudo estiver correto, a pull request será aceita, sendo feito, então, um merge da branch de João à branch master.
-
 
 ## POLÍTICA DE TRABALHO
 
@@ -146,6 +144,8 @@ Existem padrões para a nomenclatura dos branches, dos usuários, para as mensag
 >> Reorganização dos scripts de insert.
 >> Havia um único script que fazia todas as inserções em todas as tabelas. Essa responsabilidade agora foi quebrada em múltiplos scripts.
 >> Para conveniência foi criado um arquivo shell script que une todos esses scripts sql em um único arquivo. E para ignorar esse arquivo que é gerado, foi criado um `.gitignore`.
+
+
 
 
 # ARQUITETURA
