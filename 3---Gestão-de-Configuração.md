@@ -8,6 +8,10 @@ Como é dito na documentação da MPS.BR, “O propósito do processo Gerência 
 Dados o que a Gerência de Configuração se propõe existem resultados que se espere que se atinja. Dado o que se espera, nosso projeto utilizou dos seguintes GRE:
 > ???????????????????????? O QUE SÃO ITENS DE CONFIGURAÇÃO ????????????????????????
 
+Em relação aos atributos RAP são eles: 
+* RAP 2 - Existe uma política organizacional estabelecida e mantida para o processo;
+* RAP 3 - A execução do processo é planejada;
+* RAP 4 - A execução do processo é monitorada e ajustes são realizados.
 
 ## REPOSITÓRIOS - GIT, SVN E CVS
 
