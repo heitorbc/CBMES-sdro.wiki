@@ -14,7 +14,7 @@ Qualidade no Código - Clean Code
 
 Nos principais testes
 
-Ferramentas utilizadas
+Ferramentas utilizadas para fazer os testes e a qualidade de código
 
 
 
