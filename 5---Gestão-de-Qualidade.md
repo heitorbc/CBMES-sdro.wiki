@@ -10,9 +10,9 @@ Dados o que a Gerência de Requisitos se propõe, existem resultados que se espe
 
 Em relação aos atributos RAP são eles: 
 
-*
+* .
 
-*
+* .
 
 ## O que é um Teste Unitário?
 
