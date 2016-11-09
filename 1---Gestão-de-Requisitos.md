@@ -1,3 +1,31 @@
+# METODOLOGIA
+
+## INTRODUÇÃO
+Como é dito na documentação da MPS.BR "O propósito do processo Gerência de Requisitos é gerenciar os requisitos do
+produto e dos componentes do produto do projeto e identificar inconsistências entre
+os requisitos, os planos do projeto e os produtos de trabalho do projeto.".
+
+Dados o que a Gerência de Requisitos se propõe existem resultados que se espere que se atinja, sendo eles:
+* GRE 1. O entendimento dos requisitos é obtido junto aos fornecedores de requisitos;
+
+* GRE 2. Os requisitos são avaliados com base em critérios objetivos e um comprometimento da equipe técnica com estes requisitos é obtido;
+
+* GRE 3. A rastreabilidade bidirecional entre os requisitos e os produtos de trabalho é estabelecida e mantida;
+
+* GRE 4. Revisões em planos e produtos de trabalho do projeto são realizadas visando identificar e corrigir inconsistências em relação aos requisitos;
+
+* GRE 5. Mudanças nos requisitos são gerenciadas ao longo do projeto.
+
+Dado o que se espera, nosso projeto utilizou dos seguintes GRE:
+* GRE 1: Todos os dados foram fornecidos pelo Corpo de Bombeiros Militar do Espírito Santo - CBMES. O processo de obtenção foi por meio de reuniões com o stakeholder. Parte dos dados foram coletadas de uma planilha do Excel já existente e de um sistema já em execução no CBMES.
+
+* GRE 4: Foram necessárias mudanças nos planos e requisitos iniciais. Pois alguns dos requisitos listados não atendiam ao real desejo do CBMES, sendo assim necessários troca-los.
+
+* GRE 5: Por falha de comunicação alguns dos requisitos eram redundantes em relação ao sistema que já se encontra em execução no CBMES. Sendo assim necessário reavaliar a real necessidade de alguns requisitos.
+
+
+
+
 # APRESENTAÇÃO DA NECESSIDADE DO PROJETO
 O Corpo de Bombeiros Militar do Espírito Santo – CBMES, em eventos de grandes proporções como por exemplo, grandes incêndios, desabamentos, fortes chuvas, enchentes, entre outros, possui a necessidade de realocar recursos (viaturas, bombeiros, equipamentos diversos) de outros Quartéis/Unidades e concentrá-los no atendimento e resolução da situação de maneira efetiva.
 
@@ -6,6 +34,8 @@ Com isso existe a necessidade de saber, quais recursos cada Unidade possui e qua
 Atualmente essa tarefa de realocação é feita de maneira manual, utilizando planilhas de Excel. CBMES buscando melhoria no controle de disponibilidade de Recursos Operacionais em tempo real, busca o desenvolvimento de um sistema para executar tarefas relativas ao gerenciamento de recursos.
 
 O sistema tem por propósito disponibilizar em tempo real a situação dos recursos para subsidiar a tomada de decisões em casos de eventos de grandes proporções. Após implementado o sistema permitirá uma resposta mais rápida aos eventos, através da composição e gerenciamento dos recursos operacionais otimizados pelo sistema e em tempo real, assim melhorando de forma visível a qualidade do atendimento à população por parte do CBMES.
+
+
 
 
 # ESPECIFICAÇÃO DOS REQUISITOS
@@ -49,6 +79,8 @@ O sistema deverá ser desktop com atualização constante da base de dados, para
 | RN2           | Os recursos só podem ser alocados a um SCO caso não estiverem sendo utilizados por uma unidade.                                        |         |
 | RN3           | Somente o Diretor e o usuário SCO podem alocar recursos para o evento SCO.                                                             |         |
 | RN4           | Em um SCO, os equipamentos usados em conjunto com uma viatura serão de uso exclusivo dela somente durante o período que o SCO existir. | RN2     |
+
+
 
 
 # DIAGRAMAS PARA EXEMPLIFICAR O DOMÍNIO
