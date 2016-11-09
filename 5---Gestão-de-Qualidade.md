@@ -1,12 +1,20 @@
 #### 1. Apresentar a metodologia seguida para garantir a qualidade dos artefatos do projeto
 
-Citando a própria MPS, "O propósito do processo Garantia da Qualidade é assegurar que os produtos de trabalho e a execução dos processos estejam em conformidade com os planos, procedimentos e padrões estabelecidos". Para tal, nós utilizamos de diversos testes sobre o nosso sistema. 
+Citando a própria MPS, "O propósito do processo Garantia da Qualidade é assegurar que os produtos de trabalho e a execução dos processos estejam em conformidade com os planos, procedimentos e padrões estabelecidos". Para tal, utilizamos de testes sobre o nosso sistema. 
 
-#### 2. Apresentar os testes utilizando BDD e TDD
 O que é um Teste Unitário?
 
+O que é um BDD?
 
+O que é um TDD?
 
+Qualidade no Código - Clean Code
+
+#### 2. Apresentar os testes utilizando BDD e TDD
+
+Nos principais testes
+
+Ferramentas utilizadas
 
 
 
