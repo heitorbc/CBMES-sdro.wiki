@@ -5,18 +5,7 @@ Como é dito na documentação da MPS.BR "O propósito do processo Gerência de 
 produto e dos componentes do produto do projeto e identificar inconsistências entre
 os requisitos, os planos do projeto e os produtos de trabalho do projeto.".
 
-Dados o que a Gerência de Requisitos se propõe existem resultados que se espere que se atinja, sendo eles:
-* GRE 1. O entendimento dos requisitos é obtido junto aos fornecedores de requisitos;
-
-* GRE 2. Os requisitos são avaliados com base em critérios objetivos e um comprometimento da equipe técnica com estes requisitos é obtido;
-
-* GRE 3. A rastreabilidade bidirecional entre os requisitos e os produtos de trabalho é estabelecida e mantida;
-
-* GRE 4. Revisões em planos e produtos de trabalho do projeto são realizadas visando identificar e corrigir inconsistências em relação aos requisitos;
-
-* GRE 5. Mudanças nos requisitos são gerenciadas ao longo do projeto.
-
-Dado o que se espera, nosso projeto utilizou dos seguintes GRE:
+Dados o que a Gerência de Requisitos se propõe existem resultados que se espere que se atinja. Dado o que se espera, nosso projeto utilizou dos seguintes GRE:
 * GRE 1: Todos os dados foram fornecidos pelo Corpo de Bombeiros Militar do Espírito Santo - CBMES. O processo de obtenção foi por meio de reuniões com o stakeholder. Parte dos dados foram coletadas de uma planilha do Excel já existente e de um sistema já em execução no CBMES.
 
 * GRE 4: Foram necessárias mudanças nos planos e requisitos iniciais. Pois alguns dos requisitos listados não atendiam ao real desejo do CBMES, sendo assim necessários troca-los.
