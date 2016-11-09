@@ -14,9 +14,9 @@ Dados o que a Gerência de Requisitos se propõe, existem resultados que se espe
 
 Em relação aos atributos RAP são eles: 
 * RAP 5 - As informações e os recursos necessários para a execução do processo são identificados e disponibilizados; <br>
-> Foi marcada um reunião com alguns membros do CBMES para que os mesmo nos passassem as informações necessárias.
+** Foi marcada um reunião com alguns membros do CBMES para que os mesmo nos passassem as informações necessárias.
 * RAP 11 - Os requisitos dos produtos de trabalho do processo são identificados; <br>
-> Apos a obtenção das informações, a laboração dos requisitos foi feita.
+** Apos a obtenção das informações, a laboração dos requisitos foi feita.
 
 
 
