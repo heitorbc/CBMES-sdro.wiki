@@ -115,7 +115,7 @@ Segundo um artigo publicado pela Oracle em 2002, o DAO gerencia a conexão com a
 
 
 ### Singleton
-Segundo GAMMA (1998), o objetivo do Singleton "Garantir que uma classe tenha somente uma instância e fornece um ponto global de acesso para a mesma".
+Segundo GAMMA (1998), o objetivo do Singleton "Garantir que uma classe tenha somente uma instância e fornece um ponto global de acesso para a mesma". Com o uso do padrão garantimos que só teremos uma instância de um determinada classe.
 
 
 
