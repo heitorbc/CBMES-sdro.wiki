@@ -28,7 +28,9 @@ Em um artigo publicado pela Universidade Federal do Paraná - UFPR o Teste Unit�
 
 
 ## O que é um TDD?
+O TDD é um estilo de desenvolvimento de software ágil derivado do método Extreme Programming (XP) (Beck 2000) e do Agile Manifesto (Agile Alliance 2000). A prática envolve a implementação de um sistema começando pelos casos de teste de um objeto. Escrevendo casos de teste e implementando estes objetos e métodos, surge a necessidade de outros métodos e objetos (Borges 2006).
 
+Em seu artigo Eduardo N. Borges salienta que no TDD, desenvolvedores usam testes para guiar o projeto do sistema durante o desenvolvimento. Através dos resultados (falhas ou sucessos) julgam o progresso do desenvolvimento. Os programadores fazem continuamente pequenas decisões aumentando as funcionalidades do software a uma taxa relativamente constante. Todos estes casos de teste devem ser realizados com sucesso sucessivamente antes de o novo código ser considerado totalmente implementado.
 
 
 ## Qualidade no Código - Clean Code
@@ -53,3 +55,13 @@ Em um artigo publicado pela Universidade Federal do Paraná - UFPR o Teste Unit�
 #### MACHADO, SOUZA. Métricas e Qualidade de Software. Disponível em: https://mmpsw.files.wordpress.com/2010/04/aula-12-qualidade-sw.pdf. Acesso em: 02 nov 2016.
 
 #### Funpar, UFPR. Diretrizes: Teste Unitário. Disponível em: http://www.funpar.ufpr.br:8080/rup/process/modguide/md_untst.htm. Acesso em: 11 nov 2016.
+
+#### Borges, Eduardo. Conceitos e Benefícios do Test Driven Development 
+. Disponível em: http://www.inf.ufrgs.br/~cesantin/TDD-Eduardo.pdf. Acesso em: 11 nov 2016.
+
+Beck, K. Extreme Programming Explained, Addison Wesley, 2000.
+
+Beck, K. Test Driven Development: By Example, Addison Wesley, 2002.
+
+Agile Alliance, The Manifesto for Agile Software Development, vol. 2003: Agile
+Alliance, 2000.
