@@ -69,3 +69,5 @@ Diante dessa realidade, queremos garantir que não teremos empecilhos para as re
 #### Beck, K. Implementation Pattens. Addison Wesley. 2007.
 
 #### Agile Alliance, The Manifesto for Agile Software Development, vol. 2003: Agile Alliance, 2000.
+
+#### Machini, Joao; Almeida, Lucianna; Meirelles, Paulo; Um Estudo de Caso do Mapeamento dos Conceitos de Código Limpo para Métricas de Código-fonte. Disponível em: http://wsl.softwarelivre.org/2012/0014/53.pdf. Acesso em: 11 nov 2016.
