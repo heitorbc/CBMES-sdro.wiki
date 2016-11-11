@@ -20,7 +20,7 @@ Em relação aos atributos RAP são eles:
 
 
 ## O que é um Teste Unitário?
-Em um artigo publicado pela Universidade Federal do Paraná - UFPR o Teste Unitário é descrito como sendo "uma implementação com base no menor elemento testável (unidades) do software e implica em testar a estrutura interna (como fluxo lógico e de dados), a função da unidade e os comportamentos observáveis. O design e a implementação de testes com ênfase na estrutura interna de uma unidade se baseiam no conhecimento da implementação da unidade (abordagem caixa branca). No entanto, o design e a implementação de testes com a finalidade de verificar os comportamentos observáveis e as funções da unidade não se baseiam no conhecimento da implementação; por isso, são conhecidas como abordagem caixa preta.".
+Em um artigo, intitulado "Diretrizes: Teste Unitário" e publicado pela Universidade Federal do Paraná - UFPR, o Teste Unitário é descrito como sendo "uma implementação com base no menor elemento testável (unidades) do software e implica em testar a estrutura interna (como fluxo lógico e de dados), a função da unidade e os comportamentos observáveis. O design e a implementação de testes com ênfase na estrutura interna de uma unidade se baseiam no conhecimento da implementação da unidade (abordagem caixa branca). No entanto, o design e a implementação de testes com a finalidade de verificar os comportamentos observáveis e as funções da unidade não se baseiam no conhecimento da implementação; por isso, são conhecidas como abordagem caixa preta.".
 
 
 ## O que é um BDD?
@@ -38,7 +38,7 @@ No livro Clean Code (Martin 2008), Robert Martin entrevistou grandes especialist
 
 Segundo Robert Martin um código limpo esta inserido em um estilo de programação que busca a proximidade a três valores: expressividade, simplicidade e flexibilidade. Tais termos também são utilizados por Kent Beck no livro Implementation Patterns (Beck 2007) que estão em conformidade com a unidade de pensamento que permeia as respostas dos especialistas. Um importante aspecto quanto o desenvolvimento de um código limpo é o reconhecimento de que ele não será obtido em uma primeira tentativa. Robert Martin ressalta que as versões iniciais de um método, classe e outras estruturas nunca são exatamente uma boa solução. E necessário tempo e preocupação com cada elemento desde o nome escolhido para uma variável até uma hierarquia de classes.
 
-Em seu artigo Joao Machini diz que o desejável é não teremos empecilhos para as refatorações. E saliente que um caminho para isso é concentrar a atenção no desenvolvimento de um código limpo. Por exemplo, se as variáveis estiverem devidamente nomeadas, não precisaremos criar um comentário para explica-las. Se os métodos estiverem bem nomeados e possuírem uma unica tarefa, não será necessário documentar o que são os parâmetros e o valor de retorno.
+Em seu artigo, publicado em 2016, Joao Machini diz que o desejável é não teremos empecilhos para as refatorações. E saliente que um caminho para isso é concentrar a atenção no desenvolvimento de um código limpo. Por exemplo, se as variáveis estiverem devidamente nomeadas, não precisaremos criar um comentário para explica-las. Se os métodos estiverem bem nomeados e possuírem uma unica tarefa, não será necessário documentar o que são os parâmetros e o valor de retorno.
 
 
 
