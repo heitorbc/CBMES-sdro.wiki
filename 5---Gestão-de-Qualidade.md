@@ -56,12 +56,10 @@ Em seu artigo Eduardo N. Borges salienta que no TDD, desenvolvedores usam testes
 
 #### Funpar, UFPR. Diretrizes: Teste Unitário. Disponível em: http://www.funpar.ufpr.br:8080/rup/process/modguide/md_untst.htm. Acesso em: 11 nov 2016.
 
-#### Borges, Eduardo. Conceitos e Benefícios do Test Driven Development 
-. Disponível em: http://www.inf.ufrgs.br/~cesantin/TDD-Eduardo.pdf. Acesso em: 11 nov 2016.
+#### Borges, Eduardo. Conceitos e Benefícios do Test Driven Development. Disponível em: http://www.inf.ufrgs.br/~cesantin/TDD-Eduardo.pdf. Acesso em: 11 nov 2016.
 
-Beck, K. Extreme Programming Explained, Addison Wesley, 2000.
+#### Beck, K. Extreme Programming Explained, Addison Wesley, 2000.
 
-Beck, K. Test Driven Development: By Example, Addison Wesley, 2002.
+#### Beck, K. Test Driven Development: By Example, Addison Wesley, 2002.
 
-Agile Alliance, The Manifesto for Agile Software Development, vol. 2003: Agile
-Alliance, 2000.
+#### Agile Alliance, The Manifesto for Agile Software Development, vol. 2003: Agile Alliance, 2000.
