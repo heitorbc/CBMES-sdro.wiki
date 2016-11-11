@@ -34,10 +34,9 @@ Em seu artigo Eduardo N. Borges salienta que no TDD, desenvolvedores usam testes
 
 
 ## Qualidade no Código - Clean Code
-No livro Clean Code [Martin 2008], o autor, Robert Martin, entrevistou grandes especialistas em desenvolvimento de software como Ward Cunningham (colaborador na criação do Fit, do Wiki e da Programação Extrema [Beck 1999]) e Dave Thomas (fundador da OTI - Object Technology International - e muito envolvido no Projeto Eclipse) questionando-os quanto a uma definição para código limpo. Cada um dos entrevistados elaborou respostas diferentes, destacando características subjetivas, como elegância, facilidade de alteração e simplicidade, e outras puramente técnicas, incluindo a falta de duplicações, presença de testes de unidade e de aceitação e a minimização do numero de entidades.
+No livro Clean Code (Martin 2008), Robert Martin entrevistou grandes especialistas em desenvolvimento de software como Ward Cunningham (colaborador na criação do Fit, do Wiki e da Programação Extrema (Beck 2000)) e Dave Thomas (fundador da OTI - Object Technology International - e muito envolvido no Projeto Eclipse) questionando-os quanto a uma definição para código limpo. No livro de Robert Martin ele diz que que cada um dos entrevistados elaborou respostas diferentes, destacando características subjetivas, como elegância, facilidade de alteração e simplicidade, e outras puramente técnicas, incluindo a falta de duplicações, presença de testes de unidade e de aceitação e a minimização do numero de entidades.
 
-Em certo sentido, um código limpo esta inserido em um estilo de programação que busca a proximidade a três valores: expressividade, simplicidade e flexibilidade. Tais termos também são utilizados por Kent Beck no livro Implementation Patterns [Beck 2007] que estão em conformidade com a unidade de pensamento que permeia as ˜ respostas dos especialistas. Um importante aspecto quanto o desenvolvimento de um código limpo é o reconhecimento de que ele não será obtido em uma primeira tentativa. Robert Martin ressalta que as versões iniciais de um método, classe e outras estruturas nunca s ´ ao exatamente uma boa solução. E necessário tempo e preocupação com cada elemento desde o ˜
-nome escolhido para uma variável até uma hierarquia de classes. ´
+Segundo Robert Martin um código limpo esta inserido em um estilo de programação que busca a proximidade a três valores: expressividade, simplicidade e flexibilidade. Tais termos também são utilizados por Kent Beck no livro Implementation Patterns (Beck 2007) que estão em conformidade com a unidade de pensamento que permeia as respostas dos especialistas. Um importante aspecto quanto o desenvolvimento de um código limpo é o reconhecimento de que ele não será obtido em uma primeira tentativa. Robert Martin ressalta que as versões iniciais de um método, classe e outras estruturas nunca são exatamente uma boa solução. E necessário tempo e preocupação com cada elemento desde o nome escolhido para uma variável até uma hierarquia de classes.
 
 Diante dessa realidade, queremos garantir que não teremos empecilhos para as refatorações. Um caminho para isso ˜ e concentrar a atenção no desenvolvimento de um código limpo. Por exemplo, se as variáveis estiverem devidamente nomeadas, não precisaremos criar um comentário para explica-las. Se os métodos estiverem bem nomeados e possuírem uma unica tarefa, não será necessário documentar o que são os parâmetros e o valor de retorno.
 
@@ -66,5 +65,7 @@ Diante dessa realidade, queremos garantir que não teremos empecilhos para as re
 #### Beck, K. Extreme Programming Explained, Addison Wesley, 2000.
 
 #### Beck, K. Test Driven Development: By Example, Addison Wesley, 2002.
+
+#### Beck, K. Implementation Pattens. Addison Wesley. 2007.
 
 #### Agile Alliance, The Manifesto for Agile Software Development, vol. 2003: Agile Alliance, 2000.
