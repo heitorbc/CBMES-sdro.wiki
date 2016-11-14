@@ -72,6 +72,6 @@ Em seu artigo, publicado em 2016, Joao Machini diz que o desejável é não tere
 
 #### Machini, Joao; Almeida, Lucianna; Meirelles, Paulo. Um Estudo de Caso do Mapeamento dos Conceitos de Código Limpo para Métricas de Código-fonte. Disponível em: http://wsl.softwarelivre.org/2012/0014/53.pdf. Acesso em: 11 nov 2016.
 
-Gerbaldo, Gianfranco; Miranda, Joyce. Aplicação do PSP (Personal Software Process) integrado ao BDD (Behavior-Driven Development) no desenvolvimento de um aplicativo Android. Disponível em: http://siaiap32.univali.br/seer/index.php/acotb/article/view/5367/2822. Acesso em: 14 mar 2016.
+#### Gerbaldo, Gianfranco; Miranda, Joyce. Aplicação do PSP (Personal Software Process) integrado ao BDD (Behavior-Driven Development) no desenvolvimento de um aplicativo Android. Disponível em: http://siaiap32.univali.br/seer/index.php/acotb/article/view/5367/2822. Acesso em: 14 mar 2016.
 
-North, D. Introducing: Behaviour-driven development. Disponível em: http://dannorth.net/introducing-bdd/. Acesso em: 14 mar 2016. 
+#### North, D. Introducing: Behaviour-driven development. Disponível em: http://dannorth.net/introducing-bdd/. Acesso em: 14 mar 2016. 
