@@ -171,4 +171,4 @@ O Slack conta com milhares de integrações de outros serviços, como o popular 
 
 #### LEDS. Política de Versionamento com o Git. Disponível em: <https://docs.google.com/document/d/1pK-mHVPaQ5UowujS13bHBMRMVQ0ydXvl1aH7N_c5hm8/pub>. Acesso em: 25 out 2016.
 
-#### LEDS. Política de Versionamento com o Git. Disponível em: <https://git-scm.com/doc>. Acesso em: 25 out 2016.
+#### GIT. Pro Git Book. Disponível em: <https://git-scm.com/doc>. Acesso em: 25 out 2016.
