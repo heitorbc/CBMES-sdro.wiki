@@ -22,7 +22,7 @@ Em um artigo, intitulado "Diretrizes: Teste Unitário" e publicado pela Universi
 ## O que é um BDD?
 O BDD (Behavior-Driven Development) foi proposto como forma de auxiliar o desenvolvedor a criar testes e integrar regras de negócio com a linguagem de programação, mantendo o foco no comportamento do software (North 2006). Sua aplicação é baseada no modelo de entradas-eventos-saídas (given-when-then) que tem como objetivo capturar cenários que reflitam os critérios de validação de um comportamento esperado para o software. 
 
-Desta forma, é possível atender aos requisitos, realizar testes automatizados nos mais diversos cenários, reduzindo assim o número de defeitos encontrados. Neste sentido, a utilização de técnicas como o BDD durante o processo de desenvolvimento de software tende a aumentar a qualidade do produto final .
+Desta forma, é possível atender aos requisitos, realizar testes automatizados nos mais diversos cenários, reduzindo assim o número de defeitos encontrados. Neste sentido, a utilização de técnicas como o BDD durante o processo de desenvolvimento de software tende a aumentar a qualidade do produto final (Gerbaldo 2014).
 
 
 ## O que é um TDD?
