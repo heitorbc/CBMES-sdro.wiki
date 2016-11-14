@@ -106,9 +106,9 @@ E quando o administrador tomar ciência do pull request, ele deve testar a build
 Se a funcionalidade sugerida pelo pull request não puder ser integrada ao projeto principal por qualquer motivo (por quebrar a build, por exemplo), o administrador deve avisar aos notificadores do pull request para que eles façam as alterações que forem necessárias.
 
 #### FINALIZAÇÃO DE SPRINT
-Optamos por utilizar Branch de funcionalidade em conjunto com o Pull Request.
+Optamos por utilizar Branch de funcionalidade em conjunto com o Pull Request. Existirá o branch principal (master) que detém a estória oficial do projeto. Quando uma nova funcionalidade for iniciada, uma nova branch deve ser criada na ponta de master.
 
-Existirá o branch principal (master) que detém a estória oficial do projeto. Quando uma nova funcionalidade for iniciada, uma nova branch deve ser criada na ponta de master.
+Porem com o decorrer do desenvolvimento acabamos utilizando Branch por desenvolvedor nos caso onde todo um domínio esta a cargo de um desenvolvedor, como por exemplo todas as funcionalidade que compõem a criação de um SCO.
 
 Assim, os membros do projeto que irão trabalhar nessa funcionalidade poderão trabalhar independentemente dos outros, e sem se preocupar em atrapalhar o funcionamento do projeto principal.
 
