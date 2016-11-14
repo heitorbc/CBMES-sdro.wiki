@@ -170,3 +170,5 @@ O Slack conta com milhares de integrações de outros serviços, como o popular 
 #### SOFTEX. MPS.BR - Melhoria de Processo do Software Brasileiro: Guia Geral MPS de Software. Disponível em <http://www.softex.br/wp-content/uploads/2013/07/MPS.BR_Guia_Geral_Software_2012-c-ISBN-1.pdf>. Acesso em: 25 out 2016.
 
 #### LEDS. Política de Versionamento com o Git. Disponível em <https://docs.google.com/document/d/1pK-mHVPaQ5UowujS13bHBMRMVQ0ydXvl1aH7N_c5hm8/pub>. Acesso em: 25 out 2016.
+
+#### LEDS. Política de Versionamento com o Git. Disponível em <https://git-scm.com/doc>. Acesso em: 25 out 2016.
