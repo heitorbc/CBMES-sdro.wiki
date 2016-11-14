@@ -20,7 +20,7 @@ Em um artigo, intitulado "Diretrizes: Teste Unitário" e publicado pela Universi
 
 
 ## O que é um BDD?
-
+O BDD (Behavior-Driven Development) foi proposto como forma de auxiliar o desenvolvedor a criar testes e integrar regras de negócio com a linguagem de programação, mantendo o foco no comportamento do software (North 2006). Sua aplicação é baseada no modelo de entradas-eventos-saídas (given-when-then) que tem como objetivo capturar cenários que reflitam os critérios de validação de um comportamento esperado para o software.
 
 
 ## O que é um TDD?
@@ -69,3 +69,5 @@ Em seu artigo, publicado em 2016, Joao Machini diz que o desejável é não tere
 #### Martin, R. C. Clean Code - A Handbook of Agile Software Craftsmanship. Prentice Hall. 2008.
 
 #### Machini, Joao; Almeida, Lucianna; Meirelles, Paulo. Um Estudo de Caso do Mapeamento dos Conceitos de Código Limpo para Métricas de Código-fonte. Disponível em: http://wsl.softwarelivre.org/2012/0014/53.pdf. Acesso em: 11 nov 2016.
+
+North, D. Introducing: Behaviour-driven development. http://dannorth.net/introducing-bdd/. Acesso em: 14 mar 2016. 
