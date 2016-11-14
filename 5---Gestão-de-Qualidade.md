@@ -10,13 +10,9 @@ Dados o que a Gerência de Requisitos se propõe, existem resultados que se espe
 
 Em relação aos atributos RAP são eles: 
 
-* .
+* RAP 4: Medidas são planejadas e coletadas para monitoração da execução do processo e ajustes são realizados;
 
-> .
-
-* .
-
-> .
+* RAP 14: Os produtos de trabalho são avaliados objetivamente com relação aos padrões, procedimentos e requisitos aplicáveis e são tratadas as não conformidades.
 
 
 ## O que é um Teste Unitário?
