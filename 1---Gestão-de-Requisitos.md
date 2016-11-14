@@ -82,7 +82,7 @@ O sistema deverá ser desktop com atualização constante da base de dados, para
 
 
 # DIAGRAMAS PARA EXEMPLIFICAR O DOMÍNIO ??????????????
-Apresentamos nas figuras abaixo diagramas de classes e de uso para especificação do domínio do problema.
+Apresentamos na figura abaixo diagramas de classes e tabelas de caso uso para especificação do domínio do problema.
 * Endereço – Informação da localidade física de determinada, ocorrência, militar e unidade.
 * Ocorrência – Evento onde existe a necessidade da presença e ação do corpo de bombeiros.
 * Militar – Funcionário que trabalhe em alguma unidade do corpo de bombeiros.
