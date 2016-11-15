@@ -52,6 +52,20 @@ O próprio site do SonarQube se define como sendo uma plataforma de código aber
 
 A Plataforma avalia a qualidade do código fonte de acordo com sete eixos: Arquitetura e Projeto, Comentários, Regras de Codificação, Erros Potenciais, Complexidade, Testes Unitários e Duplicações. Ela integra ainda outras ferramentas de análise estática para avaliação do código fonte e posterior extração das métricas de software.
 
+TRAVIS CI
+
+O GitHub será atrelado ao Travis. O Travis CI é um serviço de Integração Contínua na nuvem que pode ser conectado a repositórios no GitHub. Ele é gratuito para repositórios públicos e pago para repositórios privados.
+
+A característica mais importante do CI está seu reporting. O fato de que é possível ver se um commit foi feito, teste estão falharam, quem fez o quê, quando e como, tudo isso é notificado por e-mail, essas coisas fazem do Travis uma ferramenta valiosa no conjunto de ferramentas de um projeto.
+
+Toda vez que dermos um push no nosso repositório do GitHub, o Travis irá executar os seguintes passos:
+
+* Criar uma máquina virtual em branco
+* Pegar o código-fonte no GitHub
+* Fazer o deploy da aplicação
+* Rodar os testes
+* Notificar o usuário (via e-mail, por exemplo, mas no nosso caso será via Slack)
+
 
 
 
