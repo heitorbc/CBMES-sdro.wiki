@@ -93,7 +93,7 @@ Apresentamos na figura abaixo diagramas de classes e tabelas de caso uso para es
 ## Diagramas
 
 #### Diagrama de Classe
-![]()
+![](https://s22.postimg.org/i5au5swr3/Diagrama_de_Classe.jpg)
 
 ## Casos de Uso
 
