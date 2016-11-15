@@ -1,7 +1,7 @@
 # DIAGRAMAS PARA EXEMPLIFICAR A SOLUÇÃO
 
 #### Diagrama de Classes UML
-![](https://postimg.org/image/5159t44p9/)
+![](https://s22.postimg.org/i5au5swr3/Diagrama_de_Classe.jpg)
 
 # DEFINIÇÃO DA ARQUITETURA DE SOFTWARE
 A arquitetura de software do sistema baseia-se em uma combinação dos estilos de Modelo de domínio e Padrão Camada de Serviço com a intenção de tornar a aplicação mais organizada e fácil manutenção. Inicialmente, três partições principais foram definidas para o sistema, procurando-se preservar a divisão em camadas do padrão MVC. Cada uma dessas camadas, por sua vez, está disposta da seguinte forma: Camada de Interface com Usuário (View), Camada de Lógica de Negócio (Control) e Camada de Persistência (Model). A Figura 3 mostra a arquitetura proposta.
