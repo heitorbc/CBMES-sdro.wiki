@@ -81,7 +81,7 @@ O sistema deverá ser desktop com atualização constante da base de dados, para
 
 
 
-# DIAGRAMAS PARA EXEMPLIFICAR O DOMÍNIO ??????????????
+# DIAGRAMAS PARA EXEMPLIFICAR O DOMÍNIO
 Apresentamos na figura abaixo diagramas de classes e tabelas de caso uso para especificação do domínio do problema.
 * Funcionário - Referente a pessoas externas que pode ser mandas para auxiliar o CBMES algum evento. Por exemplo alguém mandado pela prefeitura para auxiliar em algo.
 * Locação - Data que funcionário X foi alocado.
