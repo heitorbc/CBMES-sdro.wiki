@@ -83,8 +83,10 @@ O sistema deverá ser desktop com atualização constante da base de dados, para
 
 # DIAGRAMAS PARA EXEMPLIFICAR O DOMÍNIO ??????????????
 Apresentamos na figura abaixo diagramas de classes e tabelas de caso uso para especificação do domínio do problema.
-* Endereço – Informação da localidade física de determinada, ocorrência, militar e unidade.
-* Ocorrência – Evento onde existe a necessidade da presença e ação do corpo de bombeiros.
+* Funcionário - Referente a pessoas externas que pode ser mandas para auxiliar o CBMES algum evento. Por exemplo alguém mandado pela prefeitura para auxiliar em algo.
+* Locação - Data que funcionário X foi alocado.
+* Posto Graduação – É a patente de determinado militar. 
+* SCO – Evento onde existe a necessidade da presença e ação do corpo de bombeiros.
 * Militar – Funcionário que trabalhe em alguma unidade do corpo de bombeiros.
 * Viatura – Todo e qualquer veículo pertencente ao corpo de bombeiros.
 * Equipamento – Todo e qualquer material pertencente ao corpo de bombeiros.
