@@ -45,7 +45,7 @@ Em seu artigo, publicado em 2016, Joao Machini diz que o desejável é não tere
 
 ## Principais testes
 
-## Ferramentas nos testes e na qualidade de código
+## Ferramentas usadas nos testes e na qualidade de código
 
 #### SonarQube Platform
 O próprio site do SonarQube se define como sendo uma plataforma de código aberto para gerenciamento da qualidade do código fonte, dedicada a analisar e medir continuamente a qualidade técnica a partir de um portfólio de projetos.
