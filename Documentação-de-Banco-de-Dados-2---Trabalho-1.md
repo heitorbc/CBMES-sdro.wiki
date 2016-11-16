@@ -545,8 +545,8 @@ CREATE TRIGGER log_posto_militar
 	FOR EACH ROW
 	EXECUTE PROCEDURE militar_log_posto();
 ```
-## 8.1 - Justificativa da Assertion
-> Detalhamento sobre as informações e processo de obtenção ou geração dos dados. <br>
+## 9.4.1 - Justificativa da Trigger
+> O Corpo de Bombeiro precisa do histórico dos postos/graduação já ocupados por seus militares, para que não se tenha a necessidade de se inserir manualmente esses dados foi criada essa Trigger, quando o posto do militar é atualizado ela insere um novo registro na tabela HistoricoPostoMilitar contendo o posto antigo. <br>
 
 ``` sql
 CREATE OR REPLACE FUNCTION checkEquipamentoIsAlocado()  RETURNS TRIGGER AS '
