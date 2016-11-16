@@ -571,7 +571,7 @@ AFTER INSERT OR UPDATE OF isalocado ON equipamento
 FOR EACH ROW 
 EXECUTE PROCEDURE checkEquipamentoIsAlocado();
 ```
-## 9.4.1 - Justificativa da Assertion
+## 9.4.2 - Justificativa da Assertion
 > Para garantir que um equipamento esteja alocado ou não em uma viatura foi necessário criar essa Assertion, um equipamento alocado deve ter uma viatura associada quando estiver com o campo isAlocado igual a True, e um equipamento livre não tem nenhuma viatura associada quando estiver com o campo isAlocado igual a False. <br>
 
 ## 9.5 Backup do Banco de Dados <br>
