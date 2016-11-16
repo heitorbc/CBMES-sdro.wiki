@@ -547,6 +547,10 @@ CREATE TRIGGER log_posto_militar
 ```
 
 ``` sql
+
+## 8.1 - Justificativa da Assertion
+> Detalhamento sobre as informações e processo de obtenção ou geração dos dados. <br>
+
 CREATE OR REPLACE FUNCTION checkEquipamentoIsAlocado()  RETURNS TRIGGER AS '
 BEGIN
 	IF EXISTS (
