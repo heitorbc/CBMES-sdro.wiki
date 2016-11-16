@@ -545,12 +545,10 @@ CREATE TRIGGER log_posto_militar
 	FOR EACH ROW
 	EXECUTE PROCEDURE militar_log_posto();
 ```
-
-``` sql
-
 ## 8.1 - Justificativa da Assertion
 > Detalhamento sobre as informações e processo de obtenção ou geração dos dados. <br>
 
+``` sql
 CREATE OR REPLACE FUNCTION checkEquipamentoIsAlocado()  RETURNS TRIGGER AS '
 BEGIN
 	IF EXISTS (
