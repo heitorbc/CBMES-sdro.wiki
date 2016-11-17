@@ -451,7 +451,7 @@ Link para os codigos SQL: https://goo.gl/o9INos
 ## 9.1 - GERACAO DE DADOS (MÍNIMO DE 1,5 MILHÃO DE REGISTROS PARA PRINCIPAL RELAÇAO)
 ```sql
 CREATE OR REPLACE FUNCTION random_string(INTEGER)
-RETURNS TEXT AS
+RETURNS text AS
 $BODY$
 SELECT array_to_string(
     ARRAY (
@@ -470,7 +470,8 @@ LANGUAGE sql VOLATILE;
 ################################################################################################
 
 
-CREATE or replace FUNCTION insert_viatura() RETURNS void AS $$
+CREATE or replace FUNCTION insert_viatura() 
+RETURNS void AS $$
 BEGIN
 	FOR i IN 1..1300000 LOOP
 		INSERT INTO public.viatura(isalocado, iscbmes, prefixo, placa, marca, modelo, ano, capagua, cappessoas, idcategoria, idtipoviatura, idstatus, idtipocombustivel, idunidade, idequipe, idsco)
@@ -487,7 +488,8 @@ select insert_viatura();
 ################################################################################################
 
 
-CREATE or replace FUNCTION insert_equipamento() RETURNS void AS $$
+CREATE or replace FUNCTION insert_equipamento() 
+RETURNS void AS $$
 BEGIN
 	FOR i IN 1..1500000 LOOP
 		INSERT INTO public.equipamento(nome, marca, isalocado, idstatus, idunidade, idviatura)
@@ -553,14 +555,11 @@ CREATE TRIGGER log_posto_militar
 > Para garantir que um equipamento esteja alocado ou não em uma viatura foi necessário criar essa Assertion, um equipamento alocado deve ter uma viatura associada quando estiver com o campo isAlocado igual a True, e um equipamento livre não tem nenhuma viatura associada quando estiver com o campo isAlocado igual a False. <br>
 
 ``` sql
-CREATE OR REPLACE FUNCTION checkEquipamentoIsAlocado()  RETURNS TRIGGER AS '
+CREATE OR REPLACE FUNCTION checkEquipamentoIsAlocado() 
+RETURNS trigger AS '
 BEGIN
 	IF EXISTS (
-		Select
-			E.idequipamento
-			from equipamento as E
-			where ((isalocado = false) and (idviatura is not null))
-			or ((isalocado = true) and (idviatura is null))
+		Select E.idequipamento FROM equipamento as E WHERE ((isalocado = FALSE) AND (idviatura IS NOT NULL)) OR ((isalocado = TRUE) AND (idviatura IS NULL))
 		) THEN
 			RAISE EXCEPTION ''Erro: Um Equipamento deve estar associado a uma viatura na alocacao!'';
 END IF;
