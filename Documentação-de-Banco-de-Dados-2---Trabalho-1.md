@@ -566,8 +566,7 @@ BEGIN
 	RETURN NULL;
 END
 '
-LANGUAGE 
-plpgsql;
+LANGUAGE plpgsql;
 -------------------------------------------------------------------------------------------------------------
 CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 	AFTER INSERT OR UPDATE OF isalocado ON equipamento
