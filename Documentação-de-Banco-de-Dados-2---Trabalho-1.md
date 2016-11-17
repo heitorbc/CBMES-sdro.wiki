@@ -559,19 +559,20 @@ CREATE OR REPLACE FUNCTION checkEquipamentoIsAlocado()
 RETURNS trigger AS '
 BEGIN
 	IF EXISTS (
-		   Select E.idequipamento FROM equipamento as E WHERE ((isalocado = FALSE) AND (idviatura IS NOT NULL)) OR ((isalocado = TRUE) AND (idviatura IS NULL))
-		  ) THEN RAISE EXCEPTION ''Erro: Um Equipamento deve estar associado a uma viatura na alocacao!'';
-END IF;
-RETURN NULL;
+		Select E.idequipamento FROM equipamento as E WHERE ((isalocado = FALSE) AND (idviatura IS NOT NULL)) OR ((isalocado = TRUE) AND (idviatura IS NULL))
+		)
+		THEN RAISE EXCEPTION ''Erro: Um Equipamento deve estar associado a uma viatura na alocacao!'';
+	END IF;
+	RETURN NULL;
 END
 '
 LANGUAGE 
 plpgsql;
 -------------------------------------------------------------------------------------------------------------
 CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
-AFTER INSERT OR UPDATE OF isalocado ON equipamento
-FOR EACH ROW 
-EXECUTE PROCEDURE checkEquipamentoIsAlocado();
+	AFTER INSERT OR UPDATE OF isalocado ON equipamento
+	FOR EACH ROW 
+	EXECUTE PROCEDURE checkEquipamentoIsAlocado();
 ```
 
 
