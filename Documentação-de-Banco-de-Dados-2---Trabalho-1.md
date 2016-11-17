@@ -560,9 +560,7 @@ RETURNS trigger AS '
 BEGIN
 	IF EXISTS (
 		   Select E.idequipamento FROM equipamento as E WHERE ((isalocado = FALSE) AND (idviatura IS NOT NULL)) OR ((isalocado = TRUE) AND (idviatura IS NULL))
-		  ) 
-                  THEN
-		      RAISE EXCEPTION ''Erro: Um Equipamento deve estar associado a uma viatura na alocacao!'';
+		  ) THEN RAISE EXCEPTION ''Erro: Um Equipamento deve estar associado a uma viatura na alocacao!'';
 END IF;
 RETURN NULL;
 END
