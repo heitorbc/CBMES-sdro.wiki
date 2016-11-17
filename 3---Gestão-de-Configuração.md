@@ -5,7 +5,7 @@
 
 Como é dito na documentação da MPS.BR, “O propósito do processo Gerência de Configuração é estabelecer e manter a integridade de todos os produtos de trabalho de um processo ou projeto e disponibilizá-los a todos os envolvidos.".
 
-Dados o que a Gerência de Configuração se propõe, existem resultados que se espere que se atinja. Dado o que se espera, nosso projeto utilizou dos seguintes GRE:
+Dados o que a Gerência de Configuração se propõe, existem resultados que se espere que se atinja. Dado o que se espera, nosso projeto utilizou dos seguintes GCO:
 > ???????????????????????? O QUE SÃO ITENS DE CONFIGURAÇÃO ????????????????????????
 
 Em relação aos atributos RAP são eles: 
