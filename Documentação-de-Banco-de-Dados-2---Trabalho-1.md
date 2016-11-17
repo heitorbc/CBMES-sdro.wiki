@@ -504,6 +504,9 @@ select insert_equipamento();
 ```
 
 ## 9.2 SELECT DAS TABELAS COM PRIMEIROS 10 REGISTROS INSERIDOS
+
+> ?????? Tirar os prints e colocar junto com os códigos correspondentes ??????
+
 ```sql
 SELECT * FROM categoria LIMIT 10;
 SELECT * FROM empenho LIMIT 10;
@@ -522,6 +525,9 @@ SELECT * FROM viatura LIMIT 10;
 ```
 
 ## 9.3 SELECT DAS VISÕES COM PRIMEIROS 10 REGISTROS DA VIEW
+
+> ?????? Tirar os prints e colocar junto com os códigos correspondentes. Elaborar comandos mais complexos. ??????
+
 ```sql
 CREATE VIEW dados_essenciais_das_viaturas AS SELECT isalocado, iscbmes, marca, modelo, capagua, cappessoas FROM viatura  LIMIT 10;
 CREATE VIEW dados_essenciais_das_unidades AS SELECT nome, idcomandante, idsubcomandante FROM unidade LIMIT 10;
