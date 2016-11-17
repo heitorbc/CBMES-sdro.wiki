@@ -528,6 +528,9 @@ CREATE VIEW dados_essenciais_das_equipamentos AS SELECT nome, marca, isalocado, 
 
 ## 9.4 - LISTA DE CODIGOS DAS FUNÇÕES, ASSERÇOES E TRIGGERS
 
+## 9.4.1 - Justificativa da Trigger
+> O Corpo de Bombeiro precisa do histórico dos postos/graduação já ocupados por seus militares, para que não se tenha a necessidade de se inserir manualmente esses dados foi criada essa Trigger, quando o posto do militar é atualizado ela insere um novo registro na tabela HistoricoPostoMilitar contendo o posto antigo. <br>
+
 ```sql
 CREATE OR REPLACE FUNCTION militar_log_posto()
 RETURNS trigger AS '
@@ -545,8 +548,9 @@ CREATE TRIGGER log_posto_militar
 	FOR EACH ROW
 	EXECUTE PROCEDURE militar_log_posto();
 ```
-## 9.4.1 - Justificativa da Trigger
-> O Corpo de Bombeiro precisa do histórico dos postos/graduação já ocupados por seus militares, para que não se tenha a necessidade de se inserir manualmente esses dados foi criada essa Trigger, quando o posto do militar é atualizado ela insere um novo registro na tabela HistoricoPostoMilitar contendo o posto antigo. <br>
+
+## 9.4.2 - Justificativa da Assertion
+> Para garantir que um equipamento esteja alocado ou não em uma viatura foi necessário criar essa Assertion, um equipamento alocado deve ter uma viatura associada quando estiver com o campo isAlocado igual a True, e um equipamento livre não tem nenhuma viatura associada quando estiver com o campo isAlocado igual a False. <br>
 
 ``` sql
 CREATE OR REPLACE FUNCTION checkEquipamentoIsAlocado()  RETURNS TRIGGER AS '
@@ -571,8 +575,7 @@ AFTER INSERT OR UPDATE OF isalocado ON equipamento
 FOR EACH ROW 
 EXECUTE PROCEDURE checkEquipamentoIsAlocado();
 ```
-## 9.4.2 - Justificativa da Assertion
-> Para garantir que um equipamento esteja alocado ou não em uma viatura foi necessário criar essa Assertion, um equipamento alocado deve ter uma viatura associada quando estiver com o campo isAlocado igual a True, e um equipamento livre não tem nenhuma viatura associada quando estiver com o campo isAlocado igual a False. <br>
+
 
 ## 9.5 Backup do Banco de Dados <br>
 > Detalhamento do backup. <br>
