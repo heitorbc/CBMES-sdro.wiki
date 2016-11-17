@@ -582,6 +582,9 @@ CREATE TRIGGER checkEquipamentoIsAlocadoTrigger
 
 
 ## 9.5 Backup do Banco de Dados <br>
+
+* ?????? Criar .sh para fazer Backup e restauração automáticas capturando os tempos. ??????
+
 > Detalhamento do backup. <br>
 > a) Tempo <br>
 > b) Tamanho <br>
