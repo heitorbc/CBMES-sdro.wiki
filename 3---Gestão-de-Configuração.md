@@ -6,7 +6,12 @@
 Como é dito na documentação da MPS.BR, “O propósito do processo Gerência de Configuração é estabelecer e manter a integridade de todos os produtos de trabalho de um processo ou projeto e disponibilizá-los a todos os envolvidos.".
 
 Dados o que a Gerência de Configuração se propõe, existem resultados que se espere que se atinja. Dado o que se espera, nosso projeto utilizou dos seguintes GCO:
-> ???????????????????????? O QUE SÃO ITENS DE CONFIGURAÇÃO ????????????????????????
+
+* GCO 1 - Um Sistema de Gerência de Configuração é estabelecido e mantido;
+* GCO 2 - Os itens de configuração são identificados com base em critérios estabelecidos;
+* GCO 4 - A situação dos itens de configuração e das baselines é registrada ao longo do tempo e disponibilizada;
+* GCO 5 - Modificações em itens de configuração são controladas;
+* GCO 6 - O armazenamento, o manuseio e a liberação de itens de configuração e baselines são controlados;
 
 Em relação aos atributos RAP são eles: 
 * RAP 3 - A execução do processo é planejada;
